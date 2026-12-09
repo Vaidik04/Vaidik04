@@ -1,195 +1,167 @@
-<div align="center">
-  <img
-    src="https://capsule-render.vercel.app/api?type=waving&color=0:111827,55:134E4A,100:0F766E&height=190&section=header&text=Vaidik%20Gandhi&fontSize=48&fontColor=F8FAFC&fontAlignY=38&desc=Software%20Developer%20%7C%20Independent%20Product%20Builder%20%7C%20AI%20%26%20ML%20Student&descSize=16&descAlignY=61"
-    width="100%"
-    alt="Vaidik Gandhi — Software Developer, Independent Product Builder, AI and ML Student"
-  />
+<h1 align="center">Vaidik Gandhi</h1>
 
-  <p>
-    <a href="https://vaidikgandhi.vercel.app">
-      <img src="https://img.shields.io/badge/Portfolio-Visit-111827?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio" />
-    </a>
-    <a href="https://vaidiktech.app">
-      <img src="https://img.shields.io/badge/VaidikTech-Products-0F766E?style=for-the-badge&logo=android&logoColor=white" alt="VaidikTech" />
-    </a>
-    <a href="https://www.linkedin.com/in/vaidik-gandhi-395b11378">
-      <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-    </a>
-    <a href="mailto:vaidik.gandhi1@gmail.com">
-      <img src="https://img.shields.io/badge/Email-Get%20in%20touch-BB4B45?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-    </a>
-  </p>
+<p align="center">
+  <strong>Independent Developer · Product Builder · B.Tech CSE (AI & ML)</strong>
+  <br />
+  I build practical software for real workflows — and care about what happens after the demo.
+</p>
 
-  <p><em>I build software around real workflows — and enjoy figuring out what makes it dependable.</em></p>
-</div>
+<p align="center">
+  <a href="https://vaidikgandhi.vercel.app">Portfolio</a>
+  &nbsp;·&nbsp;
+  <a href="https://vaidiktech.app">VaidikTech</a>
+  &nbsp;·&nbsp;
+  <a href="https://github.com/Vaidik04">GitHub</a>
+  &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/vaidik-gandhi-395b11378">LinkedIn</a>
+  &nbsp;·&nbsp;
+  <a href="mailto:vaidik.gandhi1@gmail.com">Email</a>
+</p>
 
 ---
 
-## A bit about me
+## A little about me
 
-Hey, I'm Vaidik — a B.Tech student in **Computer Science & Engineering (Artificial Intelligence & Machine Learning)** at **LNCT, Bhopal, India**, and an independent developer building products through **VaidikTech**.
+Hey, I'm Vaidik. I'm studying **Computer Science & Engineering (Artificial Intelligence & Machine Learning)** at **LNCT, Bhopal, India**, while building and publishing software independently through **VaidikTech**.
 
-I enjoy taking an idea beyond the demo: understanding the person who will use it, working out the data and architecture, building the actual product, and then testing what happens when conditions are less than perfect.
+I enjoy the full process of making software: understanding a user's day-to-day problem, working out the data and architecture, building the product, and finding the weak spots before they become someone else's problem.
 
-A lot of my work has a common thread: **software should be useful in the environment where people actually work.** That might mean an Android app that keeps working without internet, a jewellery billing workflow that understands metal weights and old-gold exchange, or a testing tool that checks whether an app really recovers after a process is killed.
+That has taken me in a few connected directions. I've built Android apps for specialised business workflows, explored ways for nearby phones to share work without relying on a cloud server, and started building tools to test how mobile apps behave when connectivity, power, or process state changes unexpectedly.
 
-I work mostly with Android, Kotlin, Python and web technologies. I'm also interested in applied AI, distributed systems, reliability engineering, optimisation and the lower-level details behind software behaviour.
+I don't want my work to be defined by a list of frameworks. I'd rather be known for understanding a problem, making sensible engineering decisions, and delivering something people can actually use.
 
-> I care less about how many tools a project uses and more about whether the finished thing solves the problem it started with.
+## Products
 
-## What I'm building
+I build focused applications for people whose workflows are often poorly served by generic software. These products are part of **[VaidikTech](https://vaidiktech.app)**.
 
-### VaidikTech — independent software products
+### [Girvi](https://play.google.com/store/apps/details?id=com.girvi.app)
+**Offline-first records for pledge and girvi businesses**
 
-**[VaidikTech](https://vaidiktech.app)** is the product brand through which I build and publish focused applications for everyday business and professional work. The products are deliberately shaped around specific users instead of trying to be generic software for everyone.
+Girvi helps users manage customers, pledged items, loan records, interest, renewals, top-ups, partial payments, and transaction history. The product is designed around a simple requirement: essential business records should remain accessible even when an internet connection is not.
 
-<table>
-  <tr>
-    <td width="33%" valign="top">
-      <h3><a href="https://play.google.com/store/apps/details?id=com.girvi.app">Girvi</a></h3>
-      <p><strong>Loan and pledge record management</strong></p>
-      <p>An offline-first Android app for girvi shops, pawn businesses and jewellery operators. It helps manage customers, pledged items, loan records, interest, renewals, top-ups, partial payments and transaction history.</p>
-      <p><a href="https://play.google.com/store/apps/details?id=com.girvi.app">Google Play ↗</a></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://play.google.com/store/apps/details?id=com.jewellery.invoice">JewelBill</a></h3>
-      <p><strong>Jewellery billing and shop workflows</strong></p>
-      <p>Built for jewellery retailers and goldsmiths. It brings together GST invoices, estimates, metal-weight and old-gold calculations, customer dues, PDF sharing and thermal printing, with broader inventory, HUID, workshop and daybook workflows.</p>
-      <p><a href="https://play.google.com/store/apps/details?id=com.jewellery.invoice">Google Play ↗</a></p>
-    </td>
-    <td width="33%" valign="top">
-      <h3><a href="https://play.google.com/store/apps/details?id=com.vakalat.app">AdvoKosh</a></h3>
-      <p><strong>Offline practice management for advocates</strong></p>
-      <p>A digital chamber diary for Indian advocates: matters and case files, court diary, client intake, conflict checks, legal notice tracking, fee and client ledgers, statutory reference tools and a locally encrypted document vault.</p>
-      <p><a href="https://play.google.com/store/apps/details?id=com.vakalat.app">Google Play ↗</a></p>
-    </td>
-  </tr>
-</table>
+[View on Google Play](https://play.google.com/store/apps/details?id=com.girvi.app)
 
-These products have taught me that domain knowledge matters as much as code. A useful billing flow, a trustworthy ledger or a practical court diary comes from understanding the details of the work — not just putting forms on a screen.
+### [JewelBill](https://play.google.com/store/apps/details?id=com.jewellery.invoice)
+**Billing and day-to-day workflows for jewellery businesses**
+
+JewelBill is built for jewellery retailers and goldsmiths. Its workflows include GST invoices and estimates, metal-weight calculations, old-gold exchange, customer dues, PDF sharing, and thermal printing, alongside broader shop-management features such as inventory, HUID, karigar, repair jobs, and daybook records.
+
+[View on Google Play](https://play.google.com/store/apps/details?id=com.jewellery.invoice)
+
+### [AdvoKosh](https://play.google.com/store/apps/details?id=com.vakalat.app)
+**Offline-first practice management for advocates**
+
+AdvoKosh brings together the everyday administrative work of a legal practice: matters, client records, a court diary, hearing schedules, notices, fee tracking, legal reference tools, and document organisation. Its direction is deliberately local-first, with attention to keeping professional records under the user's control.
+
+[View on Google Play](https://play.google.com/store/apps/details?id=com.vakalat.app)
+
+Building these products has taught me that domain details matter. A ledger is not just a form with a database behind it; billing is not just adding up line items; and a practice-management app has to reflect how advocates actually organise their work. The workflow should shape the software — not the other way around.
 
 ## Engineering projects
 
-These are the projects where I spend time exploring architecture, system behaviour and problems that are harder to solve with a straightforward CRUD application.
+These are the projects where I explore reliability, distributed work, local execution, and the behaviour of software under constraints.
 
 ### [ResilTrace](https://github.com/Vaidik04/ResilTrace)
 **Android reliability testing and recovery verification**
 
-A test that taps **Save** and sees a success message has not necessarily proved that the data was saved safely. ResilTrace is my attempt to test the part that is usually harder to see: how an Android app behaves when connectivity disappears, the process is stopped, the device enters Doze, or permissions change.
+A test that taps **Save** and sees a success message has not necessarily proved that the data survived. ResilTrace is a local-first framework for testing what happens when an Android app loses connectivity, is backgrounded or killed, enters Doze, or has a permission changed — and then checking whether it recovers correctly.
 
-The project brings together:
+The project combines:
 
-- A Python CLI and declarative YAML test scenarios.
-- Fault injection for network, lifecycle, power and permission conditions.
-- UI automation plus Android instrumentation and system-level probes.
-- Checks against real application state, rather than relying only on what the UI displays.
-- Reproducible evidence: logs, screenshots, timelines and HTML reports.
-- Explicit outcomes — `PASS`, `FAIL`, `INCONCLUSIVE` and `UNSUPPORTED` — so missing evidence is not mistaken for success.
+- A Python CLI with declarative YAML test scenarios.
+- Fault injection for network, lifecycle, power, and permission conditions.
+- UI automation with Android instrumentation and system-level probes.
+- Checks against application state, not only what the screen displays.
+- Reproducible run evidence, including logs, screenshots, timelines, and reports.
+- Explicit `PASS`, `FAIL`, `INCONCLUSIVE`, and `UNSUPPORTED` outcomes.
 
-**What interests me here:** test reproducibility, failure injection, Android internals, observability and proving recovery instead of assuming it.
+I'm particularly interested in the difference between an app that appears to work and one that can demonstrate that it recovered safely.
 
 ### [NodeMeld](https://github.com/Vaidik04/NodeMeld)
 **Peer-to-peer task execution across nearby Android devices**
 
-NodeMeld explores a simple question: can nearby Android phones cooperate on useful work without sending everything to a remote server?
+NodeMeld explores whether nearby Android phones can cooperate on useful work without sending every task to a remote server. One device coordinates jobs while other devices contribute local processing capacity. Document OCR is the starting workload; coordinating the devices reliably is the larger engineering challenge.
 
-One device can coordinate tasks while other devices contribute local processing capacity. Document OCR is the starting workload, but the more interesting engineering challenge is coordinating devices that have limited battery, changing thermal conditions and unreliable connections.
+The project explores:
 
-The implementation explores:
+- Nearby-device discovery, pairing, and peer-to-peer communication.
+- Coordinator and worker roles, task states, leases, and retries.
+- On-device OCR and image preprocessing with ML Kit.
+- Result verification and protection against duplicate completion.
+- Scheduling that considers battery and thermal constraints.
+- DAG-based workflows and a discrete-event simulation layer.
 
-- Nearby device discovery, pairing and local peer communication.
-- Coordinator and worker roles with task states, leases and retry handling.
-- On-device OCR and image preprocessing using ML Kit.
-- Result verification and protection against duplicate task completion.
-- Scheduling that considers device constraints such as battery and thermal state.
-- DAG-based workflows and a discrete-event simulation / experimentation layer.
-
-**What interests me here:** distributed execution, mobile networking, local processing, fault tolerance and the trade-offs of treating phones as a small cooperative computing environment.
+I'm using NodeMeld to learn more about distributed execution, mobile networking, fault tolerance, and the trade-offs of building cooperative systems from resource-constrained devices.
 
 ### [AI Disaster Response](https://github.com/Vaidik04/AIDisasterSOS_app)
-**An earlier applied-AI project**
+**An applied-AI emergency-response prototype**
 
-An emergency-response prototype exploring SOS communication, rescue workflows, voice input and computer-vision-assisted situational awareness. It was an early opportunity to bring together application development, backend services and ML components around a time-sensitive problem.
+An earlier project exploring SOS communication, rescue workflows, voice input, and computer-vision-assisted situational awareness. It brought together application development, backend components, and machine-learning experiments around a time-sensitive problem.
 
-## Research directions and experiments
+## Research directions
 
-Not every idea needs to become an app. Some are better treated as research questions first — with assumptions to test, models to compare and limitations to understand.
+Some ideas need experiments and evidence before they should be presented as products. These are research and prototype directions I'm exploring — not claims of production deployments or completed research results.
 
-| Project | Question I'm exploring | Area |
-|---|---|---|
-| **Q-Transit Nexus** | Can quantum-inspired optimisation help with multimodal route selection under changing traffic conditions? | Optimisation, QPSO, vehicle routing, SUMO, OpenStreetMap |
-| **HARP-GPU** | Can recent workload history improve runtime prediction for GPU workloads under dynamic frequency scaling? | Machine learning, GPU computing, performance and energy awareness |
-| **Computer-vision experiments** | How can vision and gesture input make desktop or interactive applications more natural to use? | OpenCV, MediaPipe, image processing and human-computer interaction |
-
-Q-Transit Nexus is a research/prototype direction, not a production traffic platform. HARP-GPU is a research direction, not a claim of a published result. I prefer to make that distinction clear.
+- **Q-Transit Nexus** — investigating quantum-inspired optimisation for multimodal route selection under changing traffic conditions, with vehicle-routing concepts, QPSO-style methods, and traffic simulation tools such as SUMO and OpenStreetMap-based workflows.
+- **HARP-GPU** — *History-Aware Runtime Prediction for GPU Workloads*. Exploring whether recent workload history can improve runtime prediction when GPU frequency changes dynamically. The topic connects machine learning, GPU computing, and energy-aware performance analysis.
+- **Computer-vision experiments** — smaller builds involving OpenCV, MediaPipe, gesture-based interaction, virtual input devices, and image processing.
 
 ## Other work
 
-I have also built smaller applications, course projects and experiments involving Python automation, desktop utilities, games, computer vision, gesture-controlled interfaces, and management tools.
+### [VaidikRatnam](https://vaidikratnam.com)
+A digital presence for my family's jewellery and gemstone business. The work brings together jewellery, gemstone guidance, and astrology-related services. It has also given me a useful product perspective: software for a real business must represent its people, expertise, customer relationships, and the trust behind the service.
 
-They are part of the learning process, but I don't treat every experiment as a flagship project. The [portfolio](https://vaidikgandhi.vercel.app) is the better place to browse a wider selection of my work and see how my projects have evolved.
+### [My portfolio](https://vaidikgandhi.vercel.app)
+My portfolio brings together selected projects and experiments, with more context about the ideas and engineering behind them. It is the best place to browse a wider selection of my work.
 
-I also work on **[VaidikRatnam](https://vaidikratnam.com)**, a digital presence for my family's jewellery and gemstone business. It gives me a different kind of product problem: representing a real business, its expertise and its customer relationships with care.
+## Technologies I work with
 
-## My toolbox
+I choose tools based on the problem. This is a snapshot of technologies I've used across projects; it isn't a claim that I use every tool in production or have the same depth in all of them.
 
-I choose technologies based on the problem. This is a snapshot of tools I've used across projects, not a claim that I use every item at the same level or in every codebase.
+- **Languages:** Kotlin, Python, Java, TypeScript, JavaScript, SQL, C, and C++.
+- **Android:** Android SDK, Jetpack Compose, Room, MVVM, Coroutines, StateFlow, WorkManager, and Gradle.
+- **Web:** React, Next.js, HTML, CSS, and Tailwind CSS.
+- **Backend:** FastAPI, Flask, Django, and REST APIs.
+- **AI and computer vision:** OpenCV, MediaPipe, ML Kit, YOLO, scikit-learn, TensorFlow, and PyTorch.
+- **Data and storage:** SQLite, Room, SQLCipher, relational databases, and local file storage.
+- **Tools:** Git, GitHub, Android Studio, VS Code, and the Android toolchain.
+- **Simulation and optimisation:** SUMO, OpenStreetMap / OSMnx workflows, and numerical optimisation libraries.
 
-<p>
-  <img src="https://skillicons.dev/icons?i=kotlin,python,java,ts,js,c,cpp&perline=7" alt="Languages: Kotlin, Python, Java, TypeScript, JavaScript, C and C++" />
-</p>
-<p>
-  <img src="https://skillicons.dev/icons?i=androidstudio,react,nextjs,tailwind,fastapi,django,flask&perline=7" alt="Development tools and frameworks: Android Studio, React, Next.js, Tailwind, FastAPI, Django and Flask" />
-</p>
-<p>
-  <img src="https://skillicons.dev/icons?i=sqlite,opencv,pytorch,tensorflow,git,github,vscode&perline=7" alt="Data, machine learning and developer tools" />
-</p>
+## How I like to build
 
-**Android:** Kotlin, Jetpack Compose, Room, MVVM, Coroutines, StateFlow, WorkManager and Gradle.
+- **Start with the workflow.** Understand what a person is trying to get done before designing the screens.
+- **Respect constraints.** Connectivity, privacy, device performance, cost, and existing habits are part of the problem — not edge cases to ignore.
+- **Finish a complete slice.** One end-to-end workflow that works is more useful than a large feature list that only works in a demo.
+- **Test failure paths.** Think about interrupted writes, duplicate actions, process death, invalid input, backups, and recovery.
+- **Keep complexity accountable.** Architecture should make a product safer or easier to evolve. It should not exist just to sound impressive.
+- **Learn from use.** Feedback, real usage, and repeatable tests should change what I build next.
 
-**Web and APIs:** React, Next.js, TypeScript, JavaScript, Tailwind CSS, FastAPI, Flask and Django.
+## What I'm focused on
 
-**AI and computer vision:** OpenCV, MediaPipe, ML Kit, YOLO, scikit-learn, TensorFlow and PyTorch.
-
-**Data and systems:** SQLite, SQL, local storage, SQLCipher, SUMO and OpenStreetMap / OSMnx workflows.
-
-## How I approach engineering
-
-- **Understand the workflow before choosing the stack.** The user problem should shape the product, not the other way around.
-- **Treat constraints as real requirements.** Connectivity, privacy, battery, device capability and cost are often part of the normal operating environment.
-- **Build a complete slice.** One dependable workflow is more valuable than a long list of half-working features.
-- **Protect data and state.** Backups, interrupted writes, duplicate actions, migrations and recovery deserve deliberate attention.
-- **Keep complexity earned.** Architecture should make the software easier to reason about and improve.
-- **Learn from use and evidence.** A working prototype is a starting point; feedback and repeatable tests decide what needs to change.
-
-## What I'm focusing on
-
-- Improving the reliability, usability and real-world workflows of Girvi, JewelBill and AdvoKosh.
-- Developing ResilTrace into a reproducible tool for testing Android failure and recovery behaviour.
-- Exploring local peer-to-peer coordination and device-aware execution through NodeMeld.
-- Learning more about distributed systems, applied optimisation, GPU performance and dependable software architecture.
+- Improving the quality and usefulness of **Girvi, JewelBill, and AdvoKosh**.
+- Making **ResilTrace** a more reproducible way to test Android failure and recovery behaviour.
+- Taking **NodeMeld** further as an experiment in peer-to-peer coordination and device-aware execution.
+- Learning more about distributed systems, optimisation, GPU performance, and dependable software architecture.
 
 ## Education
 
 **B.Tech — Computer Science & Engineering (Artificial Intelligence & Machine Learning)**  
-LNCT, Bhopal, India
+Lakshmi Narain College of Technology (LNCT), Bhopal, India.
 
-My coursework and independent learning have included programming, object-oriented development, databases, discrete mathematics and machine learning. I learn best by implementing what I study, finding where my understanding is incomplete, and improving the next version.
+My coursework and independent learning include programming, object-oriented development, databases, discrete mathematics, and machine learning. I learn best by turning concepts into working software and then examining where the first version falls short.
 
-## Find me
+## Get in touch
 
-<p>
-  <a href="https://vaidikgandhi.vercel.app">Portfolio</a> ·
-  <a href="https://vaidiktech.app">VaidikTech</a> ·
-  <a href="https://vaidikratnam.com">VaidikRatnam</a> ·
-  <a href="https://github.com/Vaidik04">GitHub</a> ·
-  <a href="https://www.linkedin.com/in/vaidik-gandhi-395b11378">LinkedIn</a>
-</p>
+I'm always interested in thoughtful conversations with developers, founders, researchers, and people working on practical technology — particularly Android, local-first software, applied AI, distributed systems, and product engineering.
 
-**Email:** [vaidik.gandhi1@gmail.com](mailto:vaidik.gandhi1@gmail.com)
+- **Portfolio:** [vaidikgandhi.vercel.app](https://vaidikgandhi.vercel.app)
+- **VaidikTech:** [vaidiktech.app](https://vaidiktech.app)
+- **GitHub:** [@Vaidik04](https://github.com/Vaidik04)
+- **LinkedIn:** [Vaidik Gandhi](https://www.linkedin.com/in/vaidik-gandhi-395b11378)
+- **Email:** [vaidik.gandhi1@gmail.com](mailto:vaidik.gandhi1@gmail.com)
 
 ---
 
-<div align="center">
-  <em>Still learning. Still building. Trying to make each release more useful, more reliable and a little less complicated.</em>
-</div>
+<p align="center">
+  <em>Still learning. Still building. Making each version more useful and more dependable.</em>
+</p>
