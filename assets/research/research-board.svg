@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="220" viewBox="0 0 1200 220" role="img" aria-labelledby="t d">
+<title id="t">Research directions</title><desc id="d">Q-Transit Nexus explores quantum-inspired routing optimisation. HARP-GPU explores history-aware GPU runtime prediction.</desc>
+<defs><linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#081522"/><stop offset="1" stop-color="#132039"/></linearGradient></defs><rect x="1" y="1" width="1198" height="218" rx="20" fill="url(#bg)" stroke="#34496b" stroke-width="2"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif"><rect x="24" y="24" width="560" height="172" rx="14" fill="#101f35" stroke="#3b5b85"/><rect x="616" y="24" width="560" height="172" rx="14" fill="#101f35" stroke="#3b5b85"/>
+<g fill="none" stroke="#93c5fd" stroke-width="2"><path d="M55 71h34l18 18-18 18H55L37 89zM72 77v24M56 89h32M650 65h42v50h-42zM658 74h26v6h-26zM658 87h26M658 98h19"/></g>
+<text x="125" y="70" font-size="23" font-weight="700" fill="#f1f7ff">Q-Transit Nexus</text><text x="125" y="94" font-size="11" letter-spacing="1.2" fill="#93c5fd">QUANTUM-INSPIRED ROUTE OPTIMISATION</text><text x="48" y="145" font-size="13" fill="#c0cfdf">Vehicle routing · QPSO-style methods · Traffic simulation</text><text x="48" y="171" font-size="11" fill="#819ab5">Research / prototype direction</text>
+<text x="720" y="70" font-size="23" font-weight="700" fill="#f1f7ff">HARP-GPU</text><text x="720" y="94" font-size="11" letter-spacing="1.2" fill="#93c5fd">HISTORY-AWARE RUNTIME PREDICTION</text><text x="640" y="145" font-size="13" fill="#c0cfdf">Workload history · GPU runtime · Dynamic frequency</text><text x="640" y="171" font-size="11" fill="#819ab5">Research / experimental investigation</text></g>
+</svg>

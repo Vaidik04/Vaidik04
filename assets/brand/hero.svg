@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+<title id="title">Vaidik Gandhi engineering workspace</title>
+<desc id="desc">A dark, teal-accented developer workspace with code monitors, a warm desk lamp, and flowing network lines.</desc>
+<defs>
+ <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#06111d"/><stop offset=".58" stop-color="#0a1c2b"/><stop offset="1" stop-color="#102c3a"/></linearGradient>
+ <linearGradient id="teal" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#2dd4bf" stop-opacity="0"/><stop offset=".55" stop-color="#2dd4bf" stop-opacity=".8"/><stop offset="1" stop-color="#38bdf8" stop-opacity=".1"/></linearGradient>
+ <linearGradient id="screen" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#0b2736"/><stop offset="1" stop-color="#07131f"/></linearGradient>
+ <filter id="blur"><feGaussianBlur stdDeviation="9"/></filter>
+ <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse"><path d="M32 0H0V32" fill="none" stroke="#2dd4bf" stroke-opacity=".07"/></pattern>
+</defs>
+<rect width="1200" height="360" rx="18" fill="url(#bg)"/>
+<rect width="1200" height="360" rx="18" fill="url(#grid)"/>
+<ellipse cx="930" cy="292" rx="310" ry="82" fill="#2dd4bf" opacity=".08" filter="url(#blur)"/>
+<path d="M0 265C170 226 236 346 416 291S654 215 806 290s249 49 394-27" fill="none" stroke="url(#teal)" stroke-width="2"/>
+<path d="M0 285C165 243 240 359 420 310S660 232 808 311s245 48 392-18" fill="none" stroke="#38bdf8" stroke-opacity=".25"/>
+<g fill="#5eead4" opacity=".6"><circle cx="92" cy="251" r="2"/><circle cx="168" cy="281" r="2"/><circle cx="251" cy="298" r="2"/><circle cx="355" cy="300" r="2"/><circle cx="456" cy="277" r="2"/></g>
+<!-- desk and workstation -->
+<path d="M610 273H1190V360H610Z" fill="#07111b"/>
+<path d="M628 276H1190" stroke="#d9a56a" stroke-opacity=".5" stroke-width="3"/>
+<!-- monitor -->
+<rect x="820" y="54" width="300" height="178" rx="9" fill="#020912" stroke="#345869" stroke-width="3"/>
+<rect x="831" y="65" width="278" height="155" rx="4" fill="url(#screen)"/>
+<g stroke="#2dd4bf" stroke-width="2" stroke-linecap="round" opacity=".85">
+ <path d="M850 87h70m-70 12h120m-120 12h89m-89 12h160m-160 12h112m-112 12h138m-138 12h74m-74 12h182m-182 12h100m-100 12h147"/>
+</g>
+<g fill="#60a5fa" opacity=".7"><rect x="850" y="82" width="28" height="3" rx="1"/><rect x="850" y="130" width="45" height="3" rx="1"/><rect x="850" y="178" width="38" height="3" rx="1"/></g>
+<path d="M954 232v24m-45 4h90" stroke="#527181" stroke-width="5" stroke-linecap="round"/>
+<!-- laptop -->
+<path d="M650 245l180 0 22 35H630Z" fill="#132c3a" stroke="#527181" stroke-width="2"/>
+<path d="M660 249h160l13 24H646Z" fill="#071522"/>
+<path d="M686 257h80m-80 6h112" stroke="#2dd4bf" stroke-width="2" opacity=".7"/>
+<!-- warm desk lamp -->
+<path d="M746 254l-17-92 28-51" fill="none" stroke="#8799a1" stroke-width="9" stroke-linecap="round"/>
+<path d="M753 112l38 5-13 37-41-8Z" fill="#152b38" stroke="#476676" stroke-width="2"/>
+<path d="M738 146l42 7" stroke="#f7b86b" stroke-width="7" stroke-linecap="round"/>
+<ellipse cx="759" cy="160" rx="62" ry="12" fill="#f7b86b" opacity=".12" filter="url(#blur)"/>
+<!-- plant -->
+<path d="M1148 276v-50m0 20c-33-28-42-57-25-62 25-5 35 28 25 62m0-4c26-36 47-38 48-18 1 19-21 32-48 34" fill="none" stroke="#4da68b" stroke-width="5" stroke-linecap="round"/>
+<path d="M1114 276h70l-8 40h-54Z" fill="#183745" stroke="#477181" stroke-width="2"/>
+<!-- books and cup -->
+<path d="M1005 273h92v9h-92zM1016 262h79v9h-79z" fill="#233c49"/>
+<path d="M936 249h38v28h-38z" fill="#1a3946" stroke="#547786"/><path d="M974 256c17-4 17 17 0 17" fill="none" stroke="#547786" stroke-width="4"/>
+<!-- subtle top labels -->
+<g font-family="Inter,Segoe UI,Arial,sans-serif"><text x="48" y="51" fill="#5eead4" font-size="11" font-weight="700" letter-spacing="3">VAIDIK GANDHI / ENGINEERING</text><text x="48" y="322" fill="#7f9ba9" font-size="11" letter-spacing="2">PRODUCTS  ·  SYSTEMS  ·  EXPERIMENTS</text></g>
+</svg>
