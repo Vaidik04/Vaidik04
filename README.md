@@ -1,22 +1,15 @@
-<table>
-  <tr>
-    <td valign="middle" width="72%">
-      <p><sub>INDEPENDENT DEVELOPER · BHOPAL, INDIA</sub></p>
-      <h1>Vaidik Gandhi</h1>
-      <p><strong>I build practical software and explore the systems underneath it.</strong></p>
-      <p>Android products, offline-first workflows, reliability engineering, peer-to-peer computing, and applied AI.</p>
-      <p>
-        <a href="https://vaidikgandhi.vercel.app">Portfolio</a> &nbsp;·&nbsp;
-        <a href="https://vaidiktech.app">VaidikTech</a> &nbsp;·&nbsp;
-        <a href="https://www.linkedin.com/in/vaidik-gandhi-395b11378">LinkedIn</a> &nbsp;·&nbsp;
-        <a href="mailto:vaidik.gandhi1@gmail.com">Email</a>
-      </p>
-    </td>
-    <td align="right" width="28%">
-      <img src="./assets/profile/portrait.jpg" width="176" alt="Portrait of Vaidik Gandhi" />
-    </td>
-  </tr>
-</table>
+<div align="left">
+  <p><sub>INDEPENDENT DEVELOPER · BHOPAL, INDIA</sub></p>
+  <h1>Vaidik Gandhi</h1>
+  <p><strong>I build practical software and explore the systems underneath it.</strong></p>
+  <p>Android products, offline-first workflows, reliability engineering, peer-to-peer computing, and applied AI.</p>
+  <p>
+    <a href="https://vaidikgandhi.vercel.app">Portfolio</a> &nbsp;·&nbsp;
+    <a href="https://vaidiktech.app">VaidikTech</a> &nbsp;·&nbsp;
+    <a href="https://www.linkedin.com/in/vaidik-gandhi-395b11378">LinkedIn</a> &nbsp;·&nbsp;
+    <a href="mailto:vaidik.gandhi1@gmail.com">Email</a>
+  </p>
+</div>
 
 ---
 
