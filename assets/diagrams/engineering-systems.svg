@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="220" viewBox="0 0 1120 220" role="img" aria-labelledby="title desc">
+<title id="title">Engineering questions behind ResilTrace and NodeMeld</title>
+<desc id="desc">Two understated system diagrams: testing application recovery and coordinating peer-to-peer tasks.</desc>
+<rect width="1120" height="220" rx="12" fill="#f4f3ee"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif" fill="#242b29">
+ <text x="30" y="32" font-size="11" font-weight="700" letter-spacing="1.5" fill="#6b756e">RESILTRACE / RECOVERY TESTING</text>
+ <text x="580" y="32" font-size="11" font-weight="700" letter-spacing="1.5" fill="#6b756e">NODEMELD / LOCAL TASK EXECUTION</text>
+ <g fill="#fff" stroke="#c6ccc5" stroke-width="1.2">
+  <rect x="30" y="58" width="170" height="86" rx="8"/>
+  <rect x="235" y="58" width="170" height="86" rx="8"/>
+  <rect x="440" y="58" width="110" height="86" rx="8"/>
+  <rect x="580" y="58" width="145" height="86" rx="8"/>
+  <rect x="760" y="58" width="145" height="86" rx="8"/>
+  <rect x="940" y="58" width="150" height="86" rx="8"/>
+ </g>
+ <g fill="none" stroke="#75877b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M200 101h35m-6-5 6 5-6 5M405 101h35m-6-5 6 5-6 5"/>
+  <path d="M725 101h35m-6-5 6 5-6 5M905 101h35m-6-5 6 5-6 5"/>
+ </g>
+ <g font-size="14" font-weight="600">
+  <text x="48" y="91">Scenario</text><text x="48" y="112">YAML</text>
+  <text x="253" y="91">Inject a</text><text x="253" y="112">failure</text>
+  <text x="455" y="91">Verify</text><text x="455" y="112">state</text>
+  <text x="599" y="91">Discover</text><text x="599" y="112">peers</text>
+  <text x="779" y="91">Dispatch</text><text x="779" y="112">work</text>
+  <text x="960" y="91">Check</text><text x="960" y="112">result</text>
+ </g>
+ <g font-size="11" fill="#69736c">
+  <text x="30" y="170">Network · lifecycle · power · permission</text>
+  <text x="580" y="170">Coordinator · workers · leases · retries</text>
+  <text x="30" y="198" font-size="10" letter-spacing="1">OBSERVE WHAT SURVIVES</text>
+  <text x="580" y="198" font-size="10" letter-spacing="1">COORDINATE WITHOUT A CLOUD BACKEND</text>
+ </g>
+ <path d="M560 22v178" stroke="#d4d8d1" stroke-width="1"/>
+</g>
+</svg>
