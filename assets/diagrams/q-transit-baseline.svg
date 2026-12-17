@@ -1,18 +1,29 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="980" height="250" viewBox="0 0 980 250" role="img" aria-labelledby="title desc">
-<title id="title">Q-Transit traffic prediction baseline results</title>
-<desc id="desc">Mean absolute percentage error for a LightGBM baseline at five, ten, and fifteen minute horizons on a synthetic time-ordered evaluation dataset with 59,980 training rows and 12,860 test rows.</desc>
-<rect x="1" y="1" width="978" height="248" rx="10" fill="#f4f3ed" stroke="#d9ddd5" stroke-width="2"/>
-<g font-family="Inter,Segoe UI,Arial,sans-serif">
- <text x="28" y="34" font-size="11" font-weight="700" letter-spacing="1.7" fill="#66736b">Q-TRANSIT / PREDICTION BASELINE</text>
- <text x="28" y="66" font-size="18" font-weight="700" fill="#192c2a">MAPE by forecast horizon</text>
- <text x="28" y="86" font-size="11" fill="#6b7770">LightGBM · 59,980 train rows · 12,860 test rows · chronological split</text>
- <g fill="#263631" font-size="12"><text x="28" y="126">5 min</text><text x="28" y="168">10 min</text><text x="28" y="210">15 min</text></g>
- <g fill="#dce3dc"><rect x="110" y="108" width="610" height="22" rx="4"/><rect x="110" y="150" width="610" height="22" rx="4"/><rect x="110" y="192" width="610" height="22" rx="4"/></g>
- <g fill="#407e6d"><rect x="110" y="108" width="369" height="22" rx="4"/><rect x="110" y="150" width="430" height="22" rx="4"/><rect x="110" y="192" width="483" height="22" rx="4"/></g>
- <g fill="#192c2a" font-size="12" font-weight="700"><text x="492" y="124">6.05%</text><text x="553" y="166">7.05%</text><text x="606" y="208">7.91%</text></g>
- <path d="M760 98V222" stroke="#d4d9d2"/>
- <text x="790" y="124" font-size="25" font-weight="700" fill="#192c2a">0.889</text><text x="790" y="143" font-size="10" letter-spacing="1" fill="#6b7770">R² · 5 MIN</text>
- <text x="790" y="177" font-size="25" font-weight="700" fill="#192c2a">0.872</text><text x="790" y="196" font-size="10" letter-spacing="1" fill="#6b7770">R² · 10 MIN</text>
- <text x="790" y="230" font-size="25" font-weight="700" fill="#192c2a">0.857</text><text x="886" y="230" font-size="10" fill="#6b7770">15 MIN R²</text>
- <text x="28" y="235" font-size="9" fill="#7a857d">Repository evaluation artifact on synthetic traffic data; not a live-traffic or field-deployment result.</text>
-</g></svg>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="310" viewBox="0 0 1100 310" role="img" aria-labelledby="title desc">
+<title id="title">Q-Transit LightGBM baseline evaluation</title>
+<desc id="desc">MAPE and R squared at five, ten, and fifteen minute horizons using synthetic traffic data and a time-ordered evaluation split.</desc>
+<rect width="1100" height="310" rx="12" fill="#0D1312" stroke="#3B4B41"/>
+<g font-family="Arial,Helvetica,sans-serif">
+ <text x="32" y="34" fill="#D9FF58" font-size="10" font-weight="700" letter-spacing="2">Q-TRANSIT / BASELINE EVALUATION</text>
+ <text x="32" y="67" fill="#F2F3EB" font-size="23" font-weight="700">Forecast error rises with the horizon.</text>
+ <text x="32" y="89" fill="#91A197" font-size="11">LightGBM · synthetic traffic data · chronological 70 / 15 / 15 split</text>
+ <path d="M32 108H1068" stroke="#3B4B41"/>
+ <text x="32" y="135" fill="#91A197" font-size="10" font-weight="700" letter-spacing="1.5">HORIZON</text>
+ <text x="225" y="135" fill="#91A197" font-size="10" font-weight="700" letter-spacing="1.5">MEAN ABSOLUTE PERCENTAGE ERROR</text>
+ <text x="835" y="135" fill="#91A197" font-size="10" font-weight="700" letter-spacing="1.5">R²</text>
+ <g fill="#EAF0E8" font-size="14" font-weight="700">
+  <text x="32" y="176">05 MIN</text><text x="32" y="221">10 MIN</text><text x="32" y="266">15 MIN</text>
+ </g>
+ <g fill="#26332C"><rect x="225" y="153" width="500" height="22" rx="3"/><rect x="225" y="198" width="500" height="22" rx="3"/><rect x="225" y="243" width="500" height="22" rx="3"/></g>
+ <g>
+  <rect x="225" y="153" width="303" height="22" rx="3" fill="#D9FF58"/>
+  <rect x="225" y="198" width="353" height="22" rx="3" fill="#62D9D0"/>
+  <rect x="225" y="243" width="396" height="22" rx="3" fill="#FF805F"/>
+ </g>
+ <g fill="#F2F3EB" font-size="13" font-weight="700">
+  <text x="741" y="170">6.05%</text><text x="741" y="215">7.05%</text><text x="741" y="260">7.91%</text>
+  <text x="835" y="170">0.889</text><text x="835" y="215">0.872</text><text x="835" y="260">0.857</text>
+ </g>
+ <path d="M814 148V276M32 282H1068" stroke="#3B4B41"/>
+ <text x="32" y="300" fill="#84968A" font-size="9">12,860 held-out rows · metrics from repository evaluation artifact · not live-city traffic or field deployment</text>
+</g>
+</svg>

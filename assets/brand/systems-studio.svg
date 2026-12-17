@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="370" viewBox="0 0 1200 370" role="img" aria-labelledby="title desc">
+<title id="title">Vaidik Gandhi — Build for the real world</title>
+<desc id="desc">A high-contrast systems-studio cover. Large editorial type sits beside a circuit-like map connecting product engineering, reliability, distributed computing and applied research.</desc>
+<defs>
+  <pattern id="grid" width="28" height="28" patternUnits="userSpaceOnUse">
+    <path d="M28 0H0V28" fill="none" stroke="#A9B8A7" stroke-opacity=".075" stroke-width="1"/>
+  </pattern>
+  <pattern id="micro" width="7" height="7" patternUnits="userSpaceOnUse">
+    <circle cx="1.5" cy="1.5" r=".65" fill="#D9FF58" opacity=".45"/>
+  </pattern>
+</defs>
+<rect width="1200" height="370" rx="12" fill="#0B1010"/>
+<rect width="1200" height="370" rx="12" fill="url(#grid)"/>
+<path d="M34 54H1166" stroke="#52645A" stroke-width="1"/>
+<g font-family="Arial,Helvetica,sans-serif">
+ <text x="38" y="34" fill="#D9FF58" font-size="11" font-weight="700" letter-spacing="2.5">VG / 04</text>
+ <text x="120" y="34" fill="#A8B5AA" font-size="10" letter-spacing="1.7">INDEPENDENT DEVELOPER · PRODUCT ENGINEERING</text>
+ <text x="1162" y="34" text-anchor="end" fill="#A8B5AA" font-size="10" letter-spacing="1.7">BHOPAL, INDIA · 2026</text>
+</g>
+
+<!-- left editorial statement -->
+<g font-family="Arial,Helvetica,sans-serif">
+ <text x="38" y="130" fill="#F3F4ED" font-size="59" font-weight="800" letter-spacing="-2.2">BUILD FOR</text>
+ <rect x="33" y="147" width="390" height="76" rx="3" fill="#D9FF58"/>
+ <text x="45" y="207" fill="#111714" font-size="59" font-weight="800" letter-spacing="-2.2">REALITY.</text>
+ <text x="40" y="260" fill="#D6DED5" font-size="16">Useful products. Dependable systems. Honest experiments.</text>
+ <text x="40" y="292" fill="#8FA197" font-size="11" letter-spacing="1.5">ANDROID  /  LOCAL-FIRST  /  RELIABILITY  /  DISTRIBUTED COMPUTING  /  AI</text>
+</g>
+
+<!-- right-side circuit / project constellation -->
+<path d="M670 88H1159V326H670Z" fill="#111A17" stroke="#394C41" stroke-width="1"/>
+<path d="M670 88H1159V326H670Z" fill="url(#micro)" opacity=".24"/>
+<g font-family="Arial,Helvetica,sans-serif">
+ <text x="696" y="116" fill="#9CAE9F" font-size="10" font-weight="700" letter-spacing="2">THE WORK, CONNECTED</text>
+ <text x="1134" y="116" text-anchor="end" fill="#D9FF58" font-size="10" letter-spacing="1.5">SYSTEM MAP / 001</text>
+</g>
+<!-- central backbone -->
+<path d="M912 150V288M912 169H755V205M912 169H1070V205M912 247H755V278M912 247H1070V278" fill="none" stroke="#718579" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="912" cy="169" r="6" fill="#D9FF58"/>
+<circle cx="912" cy="247" r="6" fill="#FF805F"/>
+<g>
+ <rect x="850" y="190" width="124" height="42" rx="4" fill="#D9FF58"/>
+ <text x="912" y="216" text-anchor="middle" fill="#101714" font-family="Arial,Helvetica,sans-serif" font-size="16" font-weight="800" letter-spacing="1">VAIDIK</text>
+ <rect x="696" y="184" width="118" height="44" rx="4" fill="#16231D" stroke="#D9FF58" stroke-width="1.4"/>
+ <rect x="1010" y="184" width="124" height="44" rx="4" fill="#16231D" stroke="#62D9D0" stroke-width="1.4"/>
+ <rect x="696" y="256" width="118" height="44" rx="4" fill="#16231D" stroke="#62D9D0" stroke-width="1.4"/>
+ <rect x="1010" y="256" width="124" height="44" rx="4" fill="#16231D" stroke="#FF805F" stroke-width="1.4"/>
+ <g font-family="Arial,Helvetica,sans-serif" text-anchor="middle">
+  <text x="755" y="202" fill="#F1F5ED" font-size="11" font-weight="700">PRODUCTS</text>
+  <text x="755" y="216" fill="#A7B8AA" font-size="9">GIRVI / JEWELBILL</text>
+  <text x="1072" y="202" fill="#F1F5ED" font-size="11" font-weight="700">RELIABILITY</text>
+  <text x="1072" y="216" fill="#A7B8AA" font-size="9">RESILTRACE</text>
+  <text x="755" y="274" fill="#F1F5ED" font-size="11" font-weight="700">DISTRIBUTED</text>
+  <text x="755" y="288" fill="#A7B8AA" font-size="9">NODEMELD</text>
+  <text x="1072" y="274" fill="#F1F5ED" font-size="11" font-weight="700">RESEARCH</text>
+  <text x="1072" y="288" fill="#A7B8AA" font-size="9">Q-TRANSIT / HARP-GPU</text>
+ </g>
+</g>
+<path d="M38 330H1162" stroke="#52645A"/>
+<text x="40" y="351" fill="#A8B5AA" font-family="Arial,Helvetica,sans-serif" font-size="10" letter-spacing="1.6">COMPUTER SCIENCE &amp; ENGINEERING · AI &amp; ML · LNCT BHOPAL</text>
+<text x="1160" y="351" text-anchor="end" fill="#D9FF58" font-family="Arial,Helvetica,sans-serif" font-size="10" font-weight="700" letter-spacing="1.5">UNDERSTAND → BUILD → VERIFY</text>
+</svg>

@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-labelledby="title desc">
+<title id="title">Vaidik Gandhi — systems engineering map</title>
+<desc id="desc">Three system maps show NodeMeld task distribution, ResilTrace failure and recovery verification, and Q-Transit simulation and optimisation.</desc>
+<rect width="1200" height="470" rx="12" fill="#0D1312" stroke="#3B4B41"/>
+<g font-family="Arial,Helvetica,sans-serif">
+ <text x="34" y="34" fill="#D9FF58" font-size="10" font-weight="700" letter-spacing="2">ENGINEERING MAP / 03 SYSTEMS</text>
+ <text x="1164" y="34" text-anchor="end" fill="#84968A" font-size="10" letter-spacing="1.5">IMPLEMENTATION FLOWS · NOT CONCEPT ART</text>
+ <path d="M34 50H1166" stroke="#3B4B41"/>
+
+ <!-- NodeMeld -->
+ <text x="34" y="83" fill="#D9FF58" font-size="18" font-weight="700">01</text>
+ <text x="76" y="83" fill="#F2F3EB" font-size="16" font-weight="700">NODEMELD</text>
+ <text x="230" y="83" fill="#91A197" font-size="10" letter-spacing="1.2">PEER-TO-PEER TASK EXECUTION</text>
+ <g fill="#151F1A" stroke="#6B8A70" stroke-width="1">
+  <rect x="34" y="105" width="154" height="58" rx="5"/>
+  <rect x="222" y="105" width="154" height="58" rx="5"/>
+  <rect x="410" y="105" width="154" height="58" rx="5"/>
+  <rect x="598" y="105" width="154" height="58" rx="5"/>
+  <rect x="786" y="105" width="154" height="58" rx="5"/>
+  <rect x="974" y="105" width="192" height="58" rx="5"/>
+ </g>
+ <g fill="none" stroke="#D9FF58" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M188 134h34m-6-5 6 5-6 5M376 134h34m-6-5 6 5-6 5M564 134h34m-6-5 6 5-6 5M752 134h34m-6-5 6 5-6 5M940 134h34m-6-5 6 5-6 5"/>
+ </g>
+ <g fill="#EAF0E8" text-anchor="middle">
+  <text x="111" y="129" font-size="12" font-weight="700">Coordinator</text><text x="111" y="146" font-size="10" fill="#9BAC9F">creates task leases</text>
+  <text x="299" y="129" font-size="12" font-weight="700">Peer discovery</text><text x="299" y="146" font-size="10" fill="#9BAC9F">Nearby / Android NSD</text>
+  <text x="487" y="129" font-size="12" font-weight="700">Worker phones</text><text x="487" y="146" font-size="10" fill="#9BAC9F">claim leased jobs</text>
+  <text x="675" y="129" font-size="12" font-weight="700">On-device OCR</text><text x="675" y="146" font-size="10" fill="#9BAC9F">ML Kit / Latin + Devanagari</text>
+  <text x="863" y="129" font-size="12" font-weight="700">Result verification</text><text x="863" y="146" font-size="10" fill="#9BAC9F">SHA-256 / retries</text>
+  <text x="1070" y="129" font-size="12" font-weight="700">Local persistence</text><text x="1070" y="146" font-size="10" fill="#9BAC9F">Room transaction</text>
+ </g>
+ <text x="34" y="183" fill="#82948A" font-size="10">CONSTRAINTS</text>
+ <text x="150" y="183" fill="#B7C4BA" font-size="10">unreliable radios · battery / thermal state · duplicate delivery · no cloud dependency</text>
+ <path d="M34 198H1166" stroke="#35443A"/>
+
+ <!-- ResilTrace -->
+ <text x="34" y="231" fill="#62D9D0" font-size="18" font-weight="700">02</text>
+ <text x="76" y="231" fill="#F2F3EB" font-size="16" font-weight="700">RESILTRACE</text>
+ <text x="230" y="231" fill="#91A197" font-size="10" letter-spacing="1.2">ANDROID FAILURE &amp; RECOVERY VERIFICATION</text>
+ <g fill="#14201F" stroke="#4F8F8A" stroke-width="1">
+  <rect x="34" y="253" width="154" height="58" rx="5"/>
+  <rect x="222" y="253" width="154" height="58" rx="5"/>
+  <rect x="410" y="253" width="154" height="58" rx="5"/>
+  <rect x="598" y="253" width="154" height="58" rx="5"/>
+  <rect x="786" y="253" width="154" height="58" rx="5"/>
+  <rect x="974" y="253" width="192" height="58" rx="5"/>
+ </g>
+ <g fill="none" stroke="#62D9D0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M188 282h34m-6-5 6 5-6 5M376 282h34m-6-5 6 5-6 5M564 282h34m-6-5 6 5-6 5M752 282h34m-6-5 6 5-6 5M940 282h34m-6-5 6 5-6 5"/>
+ </g>
+ <g fill="#EAF0E8" text-anchor="middle">
+  <text x="111" y="277" font-size="12" font-weight="700">Scenario YAML</text><text x="111" y="294" font-size="10" fill="#9BAC9F">seed + invariants</text>
+  <text x="299" y="277" font-size="12" font-weight="700">Fault labs</text><text x="299" y="294" font-size="10" fill="#9BAC9F">network / lifecycle / power</text>
+  <text x="487" y="277" font-size="12" font-weight="700">Device runner</text><text x="487" y="294" font-size="10" fill="#9BAC9F">ADB / Maestro / UI Automator</text>
+  <text x="675" y="277" font-size="12" font-weight="700">State probes</text><text x="675" y="294" font-size="10" fill="#9BAC9F">UI + instrumentation + fixture</text>
+  <text x="863" y="277" font-size="12" font-weight="700">Invariant checks</text><text x="863" y="294" font-size="10" fill="#9BAC9F">pass / fail / unknown</text>
+  <text x="1070" y="277" font-size="12" font-weight="700">Evidence bundle</text><text x="1070" y="294" font-size="10" fill="#9BAC9F">report / replay / cleanup</text>
+ </g>
+ <text x="34" y="331" fill="#82948A" font-size="10">OUTCOME MODEL</text>
+ <text x="150" y="331" fill="#B7C4BA" font-size="10">PASS · FAIL · INCONCLUSIVE · UNSUPPORTED — uncertainty is not silently counted as success</text>
+ <path d="M34 346H1166" stroke="#35443A"/>
+
+ <!-- QTransit -->
+ <text x="34" y="379" fill="#FF805F" font-size="18" font-weight="700">03</text>
+ <text x="76" y="379" fill="#F2F3EB" font-size="16" font-weight="700">Q-TRANSIT</text>
+ <text x="230" y="379" fill="#91A197" font-size="10" letter-spacing="1.2">TRAFFIC DIGITAL TWIN &amp; OPTIMISATION</text>
+ <g fill="#211A17" stroke="#A36A54" stroke-width="1">
+  <rect x="34" y="401" width="154" height="48" rx="5"/>
+  <rect x="222" y="401" width="154" height="48" rx="5"/>
+  <rect x="410" y="401" width="154" height="48" rx="5"/>
+  <rect x="598" y="401" width="154" height="48" rx="5"/>
+  <rect x="786" y="401" width="154" height="48" rx="5"/>
+  <rect x="974" y="401" width="192" height="48" rx="5"/>
+ </g>
+ <g fill="none" stroke="#FF805F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+  <path d="M188 425h34m-6-5 6 5-6 5M376 425h34m-6-5 6 5-6 5M564 425h34m-6-5 6 5-6 5M752 425h34m-6-5 6 5-6 5M940 425h34m-6-5 6 5-6 5"/>
+ </g>
+ <g fill="#F2EAE5" text-anchor="middle">
+  <text x="111" y="421" font-size="12" font-weight="700">SUMO / TraCI</text>
+  <text x="299" y="421" font-size="12" font-weight="700">Twin state</text>
+  <text x="487" y="421" font-size="12" font-weight="700">Prediction</text>
+  <text x="675" y="421" font-size="12" font-weight="700">AT-DQPSO</text>
+  <text x="863" y="421" font-size="12" font-weight="700">Route / signal</text>
+  <text x="1070" y="421" font-size="12" font-weight="700">Measure again</text>
+ </g>
+</g>
+</svg>
