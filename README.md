@@ -61,7 +61,7 @@ I build for professions that are often forced to adapt generic software to speci
         <h3>Girvi</h3>
       </a>
       <sub>FOR PLEDGE &amp; GIRVI BUSINESSES</sub>
-      <p><a href="https://play.google.com/store/apps/details?id=com.girvi.app"><img src="https://img.shields.io/badge/Google_Play-100%2B_downloads-2f6f55?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play 100+ downloads" /></a></p>
+      <p><sub>GOOGLE PLAY · 100+ DOWNLOADS</sub></p>
       <a href="https://play.google.com/store/apps/details?id=com.girvi.app"><img src="./assets/products/girvi-dashboard.png" width="156" alt="Girvi Android dashboard screenshot" /></a>
       <p align="left">An offline-first pledge ledger for customer and item records, loan lifecycle, simple and compound interest, renewals, top-ups, partial payments, and transaction history.</p>
       <p align="left"><sub>KOTLIN · ROOM · MVVM · ANDROID KEYSTORE</sub></p>
@@ -72,7 +72,7 @@ I build for professions that are often forced to adapt generic software to speci
         <h3>JewelBill</h3>
       </a>
       <sub>FOR JEWELLERY RETAILERS</sub>
-      <p><a href="https://play.google.com/store/apps/details?id=com.jewellery.invoice"><img src="https://img.shields.io/badge/Google_Play-100%2B_downloads-2f6f55?style=flat-square&logo=googleplay&logoColor=white" alt="Google Play 100+ downloads" /></a></p>
+      <p><sub>GOOGLE PLAY · 100+ DOWNLOADS</sub></p>
       <a href="https://play.google.com/store/apps/details?id=com.jewellery.invoice"><img src="./assets/products/jewelbill-dashboard.png" width="156" alt="JewelBill Android dashboard screenshot" /></a>
       <p align="left">Jewellery billing and shop operations: GST invoices, estimates, metal-weight calculations, old-gold exchange, customer khata, ESC/POS printing, inventory, HUID, karigar, repairs, and daybook.</p>
       <p align="left"><sub>JAVA 17 · ROOM · MVVM · ESC/POS</sub></p>
@@ -107,7 +107,7 @@ NodeMeld uses a coordinator/worker model to distribute image-processing and OCR 
 
 What is implemented and documented:
 
-- Google Nearby Connections using `P2P_CLUSTER` for peer discovery; an optional local Wi-Fi socket transport using Android NSD.
+- Google Nearby Connections using `P2P_CLUSTER` for peer discovery; an optional local Wi-Fi socket transport using Android NSD with ECDH P-256 key agreement and AES-256-GCM payload encryption.
 - Explicit pairing confirmation before task or image payloads are transferred.
 - Leased jobs, retries, Room transactions, and SHA-256 result verification to handle interrupted or duplicated work.
 - On-device ML Kit text recognition for Latin and Devanagari, plus image preprocessing and text cleanup.
@@ -152,7 +152,7 @@ The codebase includes:
 - An ML prediction module with temporal feature engineering, lag and rolling features, and leakage-prevention tests.
 - Baseline and optimiser experiments, with CSV / JSON result artifacts.
 
-**A result I can show:** the repository's current LightGBM traffic-prediction baseline reports the following held-out results on its **synthetic traffic dataset**. The split is chronological, not randomly shuffled.
+**A result I can show:** the repository's current LightGBM traffic-prediction baseline reports the following held-out results on its **synthetic traffic dataset**. The module uses a timestamp-based 70/15/15 chronological split (59,980 training rows and 12,860 test rows). Its leakage tests check that lag and rolling features only use past observations and that future targets never enter the input features.
 
 <div align="center">
   <img src="./assets/diagrams/q-transit-baseline.svg" width="100%" alt="Q-Transit LightGBM baseline MAPE and R squared metrics for five, ten, and fifteen minute horizons" />
