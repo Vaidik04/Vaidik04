@@ -1,36 +1,62 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="220" viewBox="0 0 1120 220" role="img" aria-labelledby="title desc">
-<title id="title">Engineering questions behind ResilTrace and NodeMeld</title>
-<desc id="desc">Two understated system diagrams: testing application recovery and coordinating peer-to-peer tasks.</desc>
-<rect width="1120" height="220" rx="12" fill="#f4f3ee"/>
-<g font-family="Inter,Segoe UI,Arial,sans-serif" fill="#242b29">
- <text x="30" y="32" font-size="11" font-weight="700" letter-spacing="1.5" fill="#6b756e">RESILTRACE / RECOVERY TESTING</text>
- <text x="580" y="32" font-size="11" font-weight="700" letter-spacing="1.5" fill="#6b756e">NODEMELD / LOCAL TASK EXECUTION</text>
- <g fill="#fff" stroke="#c6ccc5" stroke-width="1.2">
-  <rect x="30" y="58" width="170" height="86" rx="8"/>
-  <rect x="235" y="58" width="170" height="86" rx="8"/>
-  <rect x="440" y="58" width="110" height="86" rx="8"/>
-  <rect x="580" y="58" width="145" height="86" rx="8"/>
-  <rect x="760" y="58" width="145" height="86" rx="8"/>
-  <rect x="940" y="58" width="150" height="86" rx="8"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="430" viewBox="0 0 1200 430" role="img" aria-labelledby="title desc">
+<title id="title">Selected engineering systems built by Vaidik Gandhi</title>
+<desc id="desc">Three implementation flows: NodeMeld peer computing, ResilTrace Android recovery testing, and Q-Transit traffic simulation and optimisation.</desc>
+<rect x="1" y="1" width="1198" height="428" rx="10" fill="#f4f3ed" stroke="#d9ddd5" stroke-width="2"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+ <text x="34" y="35" font-size="11" font-weight="700" letter-spacing="2" fill="#66736b">ENGINEERING NOTEBOOK / SYSTEM FLOWS</text>
+ <path d="M34 52H1166" stroke="#d4d9d2"/>
+ <!-- NodeMeld -->
+ <text x="34" y="83" font-size="18" font-weight="700" fill="#192c2a">01  NodeMeld</text>
+ <text x="185" y="83" font-size="11" letter-spacing="1" fill="#397c6b">PEER-TO-PEER MOBILE COMPUTING</text>
+ <g fill="#fff" stroke="#c6d0c7" stroke-width="1.2">
+  <rect x="34" y="101" width="155" height="54" rx="6"/><rect x="219" y="101" width="155" height="54" rx="6"/>
+  <rect x="404" y="101" width="155" height="54" rx="6"/><rect x="589" y="101" width="155" height="54" rx="6"/>
+  <rect x="774" y="101" width="155" height="54" rx="6"/><rect x="959" y="101" width="207" height="54" rx="6"/>
  </g>
- <g fill="none" stroke="#75877b" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M200 101h35m-6-5 6 5-6 5M405 101h35m-6-5 6 5-6 5"/>
-  <path d="M725 101h35m-6-5 6 5-6 5M905 101h35m-6-5 6 5-6 5"/>
+ <g fill="none" stroke="#4a8475" stroke-width="1.7" stroke-linecap="round"><path d="M189 128h30m-6-5 6 5-6 5M374 128h30m-6-5 6 5-6 5M559 128h30m-6-5 6 5-6 5M744 128h30m-6-5 6 5-6 5M929 128h30m-6-5 6 5-6 5"/></g>
+ <g font-size="12" fill="#263631" text-anchor="middle">
+  <text x="111" y="123">Coordinator</text><text x="111" y="140" font-size="10" fill="#6b7770">Create a swarm</text>
+  <text x="296" y="123">Peer discovery</text><text x="296" y="140" font-size="10" fill="#6b7770">Nearby / local Wi-Fi</text>
+  <text x="481" y="123">Worker devices</text><text x="481" y="140" font-size="10" fill="#6b7770">Leased tasks</text>
+  <text x="666" y="123">On-device OCR</text><text x="666" y="140" font-size="10" fill="#6b7770">ML Kit</text>
+  <text x="851" y="123">Verify result</text><text x="851" y="140" font-size="10" fill="#6b7770">SHA-256 / retries</text>
+  <text x="1062" y="123">Local result store</text><text x="1062" y="140" font-size="10" fill="#6b7770">Room database</text>
  </g>
- <g font-size="14" font-weight="600">
-  <text x="48" y="91">Scenario</text><text x="48" y="112">YAML</text>
-  <text x="253" y="91">Inject a</text><text x="253" y="112">failure</text>
-  <text x="455" y="91">Verify</text><text x="455" y="112">state</text>
-  <text x="599" y="91">Discover</text><text x="599" y="112">peers</text>
-  <text x="779" y="91">Dispatch</text><text x="779" y="112">work</text>
-  <text x="960" y="91">Check</text><text x="960" y="112">result</text>
+ <path d="M34 173H1166" stroke="#d4d9d2"/>
+ <!-- ResilTrace -->
+ <text x="34" y="204" font-size="18" font-weight="700" fill="#192c2a">02  ResilTrace</text>
+ <text x="185" y="204" font-size="11" letter-spacing="1" fill="#397c6b">ANDROID FAILURE &amp; RECOVERY VERIFICATION</text>
+ <g fill="#fff" stroke="#c6d0c7" stroke-width="1.2">
+  <rect x="34" y="222" width="155" height="54" rx="6"/><rect x="219" y="222" width="155" height="54" rx="6"/>
+  <rect x="404" y="222" width="155" height="54" rx="6"/><rect x="589" y="222" width="155" height="54" rx="6"/>
+  <rect x="774" y="222" width="155" height="54" rx="6"/><rect x="959" y="222" width="207" height="54" rx="6"/>
  </g>
- <g font-size="11" fill="#69736c">
-  <text x="30" y="170">Network · lifecycle · power · permission</text>
-  <text x="580" y="170">Coordinator · workers · leases · retries</text>
-  <text x="30" y="198" font-size="10" letter-spacing="1">OBSERVE WHAT SURVIVES</text>
-  <text x="580" y="198" font-size="10" letter-spacing="1">COORDINATE WITHOUT A CLOUD BACKEND</text>
+ <g fill="none" stroke="#4a8475" stroke-width="1.7" stroke-linecap="round"><path d="M189 249h30m-6-5 6 5-6 5M374 249h30m-6-5 6 5-6 5M559 249h30m-6-5 6 5-6 5M744 249h30m-6-5 6 5-6 5M929 249h30m-6-5 6 5-6 5"/></g>
+ <g font-size="12" fill="#263631" text-anchor="middle">
+  <text x="111" y="244">YAML scenario</text><text x="111" y="261" font-size="10" fill="#6b7770">Seed + assertions</text>
+  <text x="296" y="244">Fault lab</text><text x="296" y="261" font-size="10" fill="#6b7770">Network / power / lifecycle</text>
+  <text x="481" y="244">Drive the app</text><text x="481" y="261" font-size="10" fill="#6b7770">ADB / Maestro</text>
+  <text x="666" y="244">Probe state</text><text x="666" y="261" font-size="10" fill="#6b7770">UI + instrumentation</text>
+  <text x="851" y="244">Check invariants</text><text x="851" y="261" font-size="10" fill="#6b7770">Not just visible UI</text>
+  <text x="1062" y="244">Evidence + cleanup</text><text x="1062" y="261" font-size="10" fill="#6b7770">Reports / rollback</text>
  </g>
- <path d="M560 22v178" stroke="#d4d8d1" stroke-width="1"/>
+ <path d="M34 294H1166" stroke="#d4d9d2"/>
+ <!-- QTransit -->
+ <text x="34" y="325" font-size="18" font-weight="700" fill="#192c2a">03  Q-Transit Nexus</text>
+ <text x="245" y="325" font-size="11" letter-spacing="1" fill="#397c6b">TRAFFIC DIGITAL TWIN &amp; ROUTE OPTIMISATION</text>
+ <g fill="#fff" stroke="#c6d0c7" stroke-width="1.2">
+  <rect x="34" y="343" width="155" height="54" rx="6"/><rect x="219" y="343" width="155" height="54" rx="6"/>
+  <rect x="404" y="343" width="155" height="54" rx="6"/><rect x="589" y="343" width="155" height="54" rx="6"/>
+  <rect x="774" y="343" width="155" height="54" rx="6"/><rect x="959" y="343" width="207" height="54" rx="6"/>
+ </g>
+ <g fill="none" stroke="#4a8475" stroke-width="1.7" stroke-linecap="round"><path d="M189 370h30m-6-5 6 5-6 5M374 370h30m-6-5 6 5-6 5M559 370h30m-6-5 6 5-6 5M744 370h30m-6-5 6 5-6 5M929 370h30m-6-5 6 5-6 5"/></g>
+ <g font-size="12" fill="#263631" text-anchor="middle">
+  <text x="111" y="365">SUMO / TraCI</text><text x="111" y="382" font-size="10" fill="#6b7770">Road network + scenario</text>
+  <text x="296" y="365">Digital-twin state</text><text x="296" y="382" font-size="10" fill="#6b7770">Vehicles / edges / signals</text>
+  <text x="481" y="365">Prediction</text><text x="481" y="382" font-size="10" fill="#6b7770">LightGBM / GNN work</text>
+  <text x="666" y="365">AT-DQPSO</text><text x="666" y="382" font-size="10" fill="#6b7770">Route / signal decisions</text>
+  <text x="851" y="365">Apply decisions</text><text x="851" y="382" font-size="10" fill="#6b7770">TraCI controllers</text>
+  <text x="1062" y="365">Measure again</text><text x="1062" y="382" font-size="10" fill="#6b7770">Travel time / emissions</text>
+ </g>
 </g>
 </svg>

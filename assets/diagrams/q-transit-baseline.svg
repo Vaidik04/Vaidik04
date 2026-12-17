@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="980" height="250" viewBox="0 0 980 250" role="img" aria-labelledby="title desc">
+<title id="title">Q-Transit traffic prediction baseline results</title>
+<desc id="desc">Mean absolute percentage error for LightGBM baseline at five, ten, and fifteen minute horizons on a synthetic time-ordered evaluation dataset.</desc>
+<rect x="1" y="1" width="978" height="248" rx="10" fill="#f4f3ed" stroke="#d9ddd5" stroke-width="2"/>
+<g font-family="Inter,Segoe UI,Arial,sans-serif">
+ <text x="28" y="34" font-size="11" font-weight="700" letter-spacing="1.7" fill="#66736b">Q-TRANSIT / PREDICTION BASELINE</text>
+ <text x="28" y="66" font-size="18" font-weight="700" fill="#192c2a">MAPE by forecast horizon</text>
+ <text x="28" y="86" font-size="11" fill="#6b7770">LightGBM · held-out temporal test split · synthetic traffic data</text>
+ <g fill="#263631" font-size="12">
+  <text x="28" y="126">5 min</text>
+  <text x="28" y="168">10 min</text>
+  <text x="28" y="210">15 min</text>
+ </g>
+ <g fill="#dce3dc"><rect x="110" y="108" width="610" height="22" rx="4"/><rect x="110" y="150" width="610" height="22" rx="4"/><rect x="110" y="192" width="610" height="22" rx="4"/></g>
+ <g fill="#407e6d"><rect x="110" y="108" width="369" height="22" rx="4"/><rect x="110" y="150" width="430" height="22" rx="4"/><rect x="110" y="192" width="483" height="22" rx="4"/></g>
+ <g fill="#192c2a" font-size="12" font-weight="700"><text x="492" y="124">6.05%</text><text x="553" y="166">7.05%</text><text x="606" y="208">7.91%</text></g>
+ <path d="M760 98V222" stroke="#d4d9d2"/>
+ <text x="790" y="124" font-size="25" font-weight="700" fill="#192c2a">0.889</text>
+ <text x="790" y="143" font-size="10" letter-spacing="1" fill="#6b7770">R² · 5 MIN</text>
+ <text x="790" y="177" font-size="25" font-weight="700" fill="#192c2a">0.872</text>
+ <text x="790" y="196" font-size="10" letter-spacing="1" fill="#6b7770">R² · 10 MIN</text>
+ <text x="790" y="230" font-size="25" font-weight="700" fill="#192c2a">0.857</text>
+ <text x="886" y="230" font-size="10" fill="#6b7770">15 MIN R²</text>
+ <text x="28" y="235" font-size="9" fill="#7a857d">Repository evaluation artifact; not a live-traffic or field-deployment result.</text>
+</g>
+</svg>
