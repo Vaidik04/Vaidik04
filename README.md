@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/brand/systems-studio.svg" width="100%" alt="Vaidik Gandhi — Build for reality. Systems studio." />
+  <img src="./assets/brand/hero-banner.png" width="100%" alt="Vaidik Gandhi — Build for reality. Shipped Android Products, Reliability Systems, Applied AI." />
 </div>
 
 <div align="center">
@@ -15,11 +15,11 @@
 
 ## The work, at a glance
 
-I'm **Vaidik Gandhi**, a Computer Science & Engineering (AI & ML) student at **LNCT, Bhopal**, and an independent product builder at **[VaidikTech](https://vaidiktech.app)**.
+I'm **Vaidik Gandhi**, a Computer Science & Engineering (AI & ML) student at **LNCT, Bhopal**, and the independent builder behind **[VaidikTech](https://vaidiktech.app)**.
 
-My work sits where product engineering meets systems thinking. I build Android software for real business workflows, and I explore harder engineering questions around offline reliability, peer-to-peer execution, traffic optimisation, and GPU performance.
+My work sits where **product engineering** meets **systems thinking**. On one side, I ship offline-first Android software for real business workflows—pledge ledgers, jewellery billing workstations, and legal practice desks. On the other, I build tools and research prototypes for failure verification, peer-to-peer execution, developer continuity, physical model diagnostics, and real-time traffic optimisation.
 
-The common thread is that I want to understand the entire system—not just make the interface look finished.
+The common thread is simple: understand the entire system—not just the surface.
 
 <table>
   <tr>
@@ -31,12 +31,12 @@ The common thread is that I want to understand the entire system—not just make
     <td width="25%" valign="top">
       <h2>100+</h2>
       <sub>DOWNLOADS EACH</sub><br/>
-      Girvi and JewelBill store listings
+      Girvi &amp; JewelBill on Play Store
     </td>
     <td width="25%" valign="top">
-      <h2>02</h2>
-      <sub>SYSTEMS PROJECTS</sub><br/>
-      NodeMeld · ResilTrace
+      <h2>06</h2>
+      <sub>SYSTEMS &amp; AI REPOS</sub><br/>
+      ResilTrace · NodeMeld · Projectra +3
     </td>
     <td width="25%" valign="top">
       <h2>38</h2>
@@ -46,11 +46,14 @@ The common thread is that I want to understand the entire system—not just make
   </tr>
 </table>
 
-<sub>Google Play displays the 100+ download threshold for Girvi and JewelBill; this is not an active-user figure. Checked 17 December 2026.</sub>
+<p><sub><strong>Core stack:</strong> Kotlin · Python · Java · TypeScript · Jetpack Compose · FastAPI · Next.js · PostgreSQL / pgvector · Room SQLite</sub><br/>
+<sub><em>Google Play displays the 100+ download threshold for Girvi and JewelBill; this is not an active-user figure.</em></sub></p>
 
-## 01 — Products / VaidikTech
+---
 
-Three products. Three different professions. One principle: software should fit the way the work actually happens.
+## 01 — Shipped Products · VaidikTech
+
+Three products. Three different professions. One principle: **software should fit the way the work actually happens.**
 
 <table>
   <tr>
@@ -93,119 +96,101 @@ Three products. Three different professions. One principle: software should fit 
   </tr>
 </table>
 
-**What I learned building these:** a jewellery invoice, a girvi ledger, and a legal case diary are not interchangeable CRUD screens. Their domain rules, calculations, vocabulary, and daily habits are the product.
+> **What I learned shipping these:** a jewellery invoice, a girvi ledger, and a legal case diary are not interchangeable CRUD screens. Their domain rules, calculations, vocabulary, and daily habits *are* the product.
 
-More: **[vaidiktech.app](https://vaidiktech.app)**.
+More at **[vaidiktech.app](https://vaidiktech.app)**.
 
-## 02 — Systems / engineering work
+---
 
-These are the two projects that best represent the kind of engineering problems I like to work on.
+## 02 — Systems, Reliability & Developer Tooling
 
-### [RESILTRACE](https://github.com/Vaidik04/ResilTrace)  
-**Android reliability testing · Python + Kotlin**
-
-> An app showing “Saved” is not proof that the data survived a network drop, process death, or restart.
-
-ResilTrace turns failure testing into a reproducible workflow:
-
-```text
-SCENARIO YAML → FAULT LAB → DEVICE / APP → STATE PROBES → INVARIANTS → EVIDENCE
-```
-
-- Four fault labs: network, lifecycle, power, and permissions.
-- Seeded YAML scenarios with actions, waits, and assertions.
-- ADB, Maestro / UI Automator, Android instrumentation probes, system logs, and a local backend fixture.
-- LIFO cleanup so device changes have matching restoration steps.
-- Reports with timelines, screenshots, redacted logs, JSON results, HTML output, and replay commands.
-
-Its result model is deliberately honest: **PASS · FAIL · INCONCLUSIVE · UNSUPPORTED**. A test that could not verify an invariant does not become a pass.
-
-<sub>PYTHON 3.11+ · PYTEST · ADB · YAML · ANDROID INSTRUMENTATION · KOTLIN PROBE SDK</sub>
-
-[Inspect the implementation →](https://github.com/Vaidik04/ResilTrace)
-
-### [NODEMELD](https://github.com/Vaidik04/NodeMeld)  
-**Peer-to-peer Android computing · Kotlin**
-
-> Can nearby Android phones cooperate on useful work without relying on a cloud backend?
-
-NodeMeld uses a coordinator / worker model to distribute image-processing and OCR tasks among nearby devices.
-
-- Google Nearby Connections with `P2P_CLUSTER`; optional local Wi-Fi sockets discovered through Android NSD.
-- Numeric pairing confirmation before task or image data is shared.
-- Leased jobs, retries, Room transactions, and SHA-256 result verification.
-- Optional socket transport with ECDH P-256 key agreement and AES-256-GCM payload encryption.
-- On-device ML Kit recognition for Latin and Devanagari.
-- Battery- and thermal-aware concurrency control, workflow DAGs, and simulation tooling.
-
-<sub>KOTLIN 2.0 · JETPACK COMPOSE · ROOM · DATASTORE · NEARBY CONNECTIONS · ML KIT</sub>
-
-[Inspect the implementation →](https://github.com/Vaidik04/NodeMeld)
+| System | Problem | Architecture & Verification |
+|---|---|---|
+| **[RESILTRACE](https://github.com/Vaidik04/ResilTrace)**<br/><sub>Python + Kotlin</sub> | *"Saved" in the UI isn't proof data survived a network drop, process death, or restart.* | Seeded YAML scenarios → 4 fault labs (network, lifecycle, power, permissions) → ADB / Maestro / instrumentation probes → LIFO cleanup.<br/>Outcome model: **`PASS · FAIL · INCONCLUSIVE · UNSUPPORTED`**. |
+| **[NODEMELD](https://github.com/Vaidik04/NodeMeld)**<br/><sub>Kotlin 2.0 · Compose</sub> | *Can nearby Android phones cooperate on useful work without a cloud backend?* | Coordinator/worker leases over Nearby Connections (`P2P_CLUSTER`) & NSD sockets, numeric pairing, ECDH P-256 + AES-256-GCM, SHA-256 checks, Room transactions, and on-device ML Kit OCR (Latin + Devanagari). |
+| **[PROJECTRA](https://github.com/Vaidik04/Projectra)**<br/><sub>TypeScript · Next.js</sub> | *Stepping away from a multi-repo project shouldn't cost half a day of context recovery.* | Multi-repo `Resume Project` graph, read-only GitHub App (HMAC webhooks, discrete health signals—no vanity scores), VS Code offline outbox (no code/keystroke collection), and `pgvector` + FTS citation-checked memory. |
 
 <div align="center">
-  <img src="./assets/diagrams/systems-architecture.svg" width="100%" alt="Implementation-level flows for NodeMeld, ResilTrace, and Q-Transit" />
+  <img src="./assets/diagrams/systems-architecture.svg" width="100%" alt="Implementation-level flows for NodeMeld, ResilTrace, and QRoute" />
 </div>
 
-## 03 — Applied AI / Q-Transit Nexus
+---
 
-### [Q-TRANSIT NEXUS](https://github.com/Vaidik04/q-transit-nexus)  
-**Multimodal traffic digital twin · simulation · optimisation**
+## 03 — Applied AI, Diagnostics & Quantitative Systems
 
-The question: what happens to a transport network when conditions change and an optimiser reacts?
+### [AXIOMFORGE](https://github.com/Vaidik04/AxiomForge)
+**Physical model intelligence · Confounding-Aware Diagnostic Investigation (CADI) · Python + TypeScript**
 
-The repository connects SUMO / TraCI simulation, a versioned digital-twin state, traffic prediction, adaptive discrete quantum-inspired particle-swarm optimisation, dynamic route application, signal control, and before/after metrics.
+Investigates *why* a physical simulation disagrees with reference observations—combining structural, parametric, and observational explanations with expected-risk experiment selection. Enforces explicit non-identifiability reporting, open-set rejection of inadequate candidate models, and reproducible regression tests, always separating an **experimentally verified cause** from a **plausible explanation**.
 
-The system contains scenario runners for normal flow, accidents, congestion, emergency priority, and recovery. Its prediction module includes temporal feature engineering, lag and rolling features, and explicit leakage-prevention tests.
+<sub>PYTHON · FASTAPI · CELERY · REACT · TYPESCRIPT · TAILWIND</sub> — [Inspect AxiomForge →](https://github.com/Vaidik04/AxiomForge)
 
-**A measurable result from the repository:** the current LightGBM traffic-prediction baseline was evaluated on synthetic traffic data using a chronological 70/15/15 split: 59,980 training rows and 12,860 held-out test rows.
+---
+
+### [QROUTE](https://github.com/Vaidik04/QRoute)
+**Traffic digital twin · dynamic rerouting orchestrator · Python**
+
+Central orchestration backend and control dashboard built with **FastAPI**, **PostgreSQL / PostGIS + SQLite** dual ORM, **SUMO / TraCI**, and **WebSockets**. Ingests road closures and incidents, evaluates affected vehicles, runs **Adaptive D-QPSO** (plus QPSO, PSO, GA, ACO) VRP re-optimisation, applies updated routes to simulation, and streams GeoJSON changes to an interactive Leaflet + Chart.js dashboard.
+
+**Measurable prediction baseline (`q-transit-nexus`):** LightGBM traffic prediction evaluated on synthetic traffic data using a chronological 70/15/15 split (`59,980` training rows, `12,860` held-out test rows):
 
 <div align="center">
-  <img src="./assets/diagrams/q-transit-baseline.svg" width="100%" alt="Q-Transit LightGBM baseline MAPE and R squared across three forecast horizons" />
+  <img src="./assets/diagrams/q-transit-baseline.svg" width="100%" alt="QRoute LightGBM baseline MAPE and R squared across three forecast horizons" />
 </div>
 
-These are synthetic-data model-evaluation results—not live-city traffic measurements or evidence of a deployed routing service.
+<sub>These are synthetic-data evaluation results—not live-city traffic measurements or evidence of a deployed routing service.</sub>
 
-<sub>PYTHON · LIGHTGBM / GNN WORK · SUMO · TRACI · FASTAPI · AT-DQPSO</sub>
+<sub>PYTHON · FASTAPI · POSTGIS · SUMO · TRACI · WEBSOCKETS · AT-DQPSO · LIGHTGBM</sub> — [Explore QRoute →](https://github.com/Vaidik04/QRoute)
 
-[Explore Q-Transit Nexus →](https://github.com/Vaidik04/q-transit-nexus)
+---
 
-## 04 — Research / HARP-GPU
+### [STOCKTRACKER PRO](https://github.com/Vaidik04/StockTracker-Portfolio-Prediction)
+**Indian NSE/BSE portfolio accounting, risk analytics & ML forecasting · Python**
+
+- **Accounting & Risk:** FIFO `BUY`/`SELL`/`DIVIDEND`/`SPLIT`/`BONUS` ledger with XIRR and Indian STCG/LTCG tax estimation, plus Beta, Alpha, Sharpe, Sortino, Calmar, and 95% Historical VaR/CVaR.
+- **Backtesting & Forecasting:** 5-strategy backtester with slippage/brokerage modeling, `TimeSeriesSplit` walk-forward CV with quantile `GradientBoostingRegressor` cones (`q10`/`q50`/`q90`), and deterministic offline demo fallback.
+
+<sub>PYTHON · FASTAPI · SQLITE (WAL) · SCIKIT-LEARN · TRADINGVIEW LIGHTWEIGHT CHARTS</sub> — [Inspect StockTracker Pro →](https://github.com/Vaidik04/StockTracker-Portfolio-Prediction)
+
+---
 
 ### HARP-GPU · History-Aware Runtime Prediction for GPU Workloads
+**Ongoing research direction**
 
-Can recent workload history improve GPU runtime prediction when frequency and operating conditions change?
+Exploring whether recent workload history improves GPU runtime prediction under dynamic frequency scaling and changing operating conditions—connecting workload feature engineering, runtime prediction, and energy-aware computing. *(Ongoing investigation—not a published result or completed product.)*
 
-This research direction connects workload feature engineering, runtime prediction, dynamic frequency scaling, and energy-aware computing. It is ongoing investigation—not a published result or a completed product.
+---
 
-## 05 — Engineering toolkit
+## 04 — How I Work & Full Toolkit
+
+- **Understand the workflow before designing the screen.** Domain rules and daily habits come first.
+- **Treat connectivity, privacy, and device constraints as design inputs.** Offline-first and local-first by default.
+- **Protect state:** backups, retries, interrupted writes, and process death are normal cases, not edge cases.
+- **Verify beyond the UI:** a success toast is not proof of a persisted, consistent result.
+- **Keep experiments honest:** label synthetic data, report uncertainty explicitly, and separate verified causes from plausible explanations.
 
 <details>
-  <summary><strong>Languages, frameworks, and tools I work with</strong></summary>
+  <summary><strong>Full engineering toolkit — languages, frameworks, and infrastructure</strong></summary>
   <br/>
+
   | Area | Technologies |
   |---|---|
-  | Languages | Kotlin, Python, Java, TypeScript, JavaScript, SQL, C, C++ |
-  | Android | Jetpack Compose, Room, Coroutines, StateFlow, WorkManager, Hilt, Gradle |
-  | Web / backend | React, Next.js, Tailwind CSS, FastAPI, Flask, Django |
-  | AI / vision | OpenCV, MediaPipe, ML Kit, YOLO, scikit-learn, TensorFlow, PyTorch |
-  | Data / security | SQLite, SQLCipher, Android Keystore, local storage |
-  | Simulation | SUMO, TraCI, OpenStreetMap / OSMnx, PSO / QPSO |
-  <sub>Different tools have different levels of depth; the project repositories show how each is used.</sub>
+  | **Languages** | Kotlin, Python, Java, TypeScript, JavaScript, SQL, C, C++ |
+  | **Android** | Jetpack Compose, Room, Coroutines, StateFlow, WorkManager, Hilt, Gradle |
+  | **Web & Backend** | React, Next.js, Tailwind CSS, FastAPI, Flask, Django |
+  | **AI & Vision** | OpenCV, MediaPipe, ML Kit, YOLO, scikit-learn, LightGBM, TensorFlow, PyTorch |
+  | **Data & Security** | PostgreSQL (`pgvector`, PostGIS), SQLite (WAL), SQLCipher, Android Keystore |
+  | **Simulation & Ops** | SUMO, TraCI, OpenStreetMap / OSMnx, PSO / QPSO, Docker, Pytest |
+
+  <sub>Depth varies by tool; the repositories above show how each is applied in practice.</sub>
 </details>
 
-## How I work
+---
 
-- **Understand the workflow before designing the screen.**
-- **Treat connectivity, privacy, and device constraints as design inputs.**
-- **Protect state:** backups, retries, interrupted writes, and process death are normal cases.
-- **Verify beyond the UI:** a success message is not proof of a correct persisted result.
-- **Keep experiments honest:** reproducibility matters, and synthetic data must be labelled.
+## 05 — Beyond Software
 
-## Beyond software
-
-**[VaidikRatnam](https://vaidikratnam.com)** — a digital presence for my family's jewellery and gemstone business. It keeps me close to the domain knowledge and trust behind a real business.
-
-**[Personal portfolio](https://vaidikgandhi.vercel.app)** — a searchable archive of 38 documented builds, experiments, and case studies.
+- **[VaidikRatnam](https://vaidikratnam.com)** — digital presence for my family's jewellery and gemstone business, keeping me close to the domain knowledge and trust behind real commerce.
+- **[Personal Portfolio](https://vaidikgandhi.vercel.app)** — a searchable archive of 38 documented builds, experiments, and case studies.
 
 ---
 

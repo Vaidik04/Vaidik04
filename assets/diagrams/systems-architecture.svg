@@ -1,88 +1,212 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="470" viewBox="0 0 1200 470" role="img" aria-labelledby="title desc">
-<title id="title">Vaidik Gandhi — systems engineering map</title>
-<desc id="desc">Three system maps show NodeMeld task distribution, ResilTrace failure and recovery verification, and Q-Transit simulation and optimisation.</desc>
-<rect width="1200" height="470" rx="12" fill="#0D1312" stroke="#3B4B41"/>
-<g font-family="Arial,Helvetica,sans-serif">
- <text x="34" y="34" fill="#D9FF58" font-size="10" font-weight="700" letter-spacing="2">ENGINEERING MAP / 03 SYSTEMS</text>
- <text x="1164" y="34" text-anchor="end" fill="#84968A" font-size="10" letter-spacing="1.5">IMPLEMENTATION FLOWS · NOT CONCEPT ART</text>
- <path d="M34 50H1166" stroke="#3B4B41"/>
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="540" viewBox="0 0 1200 540" role="img" aria-labelledby="title desc">
+<title id="title">Vaidik Gandhi — Systems Engineering Architecture</title>
+<desc id="desc">Implementation-level flows for NodeMeld peer-to-peer execution, ResilTrace Android failure verification, and QRoute traffic digital twin.</desc>
+<defs>
+  <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#070B0A"/>
+    <stop offset="50%" stop-color="#0B1110"/>
+    <stop offset="100%" stop-color="#080C0E"/>
+  </linearGradient>
+  <radialGradient id="glowLime" cx="0.15" cy="0.22" r="0.45">
+    <stop offset="0%" stop-color="#D9FF58" stop-opacity="0.10"/>
+    <stop offset="100%" stop-color="#D9FF58" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowCyan" cx="0.5" cy="0.52" r="0.45">
+    <stop offset="0%" stop-color="#62D9D0" stop-opacity="0.09"/>
+    <stop offset="100%" stop-color="#62D9D0" stop-opacity="0"/>
+  </radialGradient>
+  <radialGradient id="glowCoral" cx="0.85" cy="0.82" r="0.45">
+    <stop offset="0%" stop-color="#FF805F" stop-opacity="0.10"/>
+    <stop offset="100%" stop-color="#FF805F" stop-opacity="0"/>
+  </radialGradient>
+  <pattern id="dots" width="20" height="20" patternUnits="userSpaceOnUse">
+    <circle cx="2" cy="2" r="0.9" fill="#9EB3A6" fill-opacity="0.14"/>
+  </pattern>
+  <linearGradient id="cardGlass" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#18231F" stop-opacity="0.95"/>
+    <stop offset="100%" stop-color="#0E1513" stop-opacity="0.95"/>
+  </linearGradient>
+  <linearGradient id="cardGlassCyan" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#152224" stop-opacity="0.95"/>
+    <stop offset="100%" stop-color="#0D1516" stop-opacity="0.95"/>
+  </linearGradient>
+  <linearGradient id="cardGlassCoral" x1="0" y1="0" x2="0" y2="1">
+    <stop offset="0%" stop-color="#241916" stop-opacity="0.95"/>
+    <stop offset="100%" stop-color="#140F0E" stop-opacity="0.95"/>
+  </linearGradient>
+  <filter id="softGlow" x="-20%" y="-20%" width="140%" height="140%">
+    <feGaussianBlur stdDeviation="2.5" result="blur"/>
+    <feMerge>
+      <feMergeNode in="blur"/>
+      <feMergeNode in="SourceGraphic"/>
+    </feMerge>
+  </filter>
+</defs>
 
- <!-- NodeMeld -->
- <text x="34" y="83" fill="#D9FF58" font-size="18" font-weight="700">01</text>
- <text x="76" y="83" fill="#F2F3EB" font-size="16" font-weight="700">NODEMELD</text>
- <text x="230" y="83" fill="#91A197" font-size="10" letter-spacing="1.2">PEER-TO-PEER TASK EXECUTION</text>
- <g fill="#151F1A" stroke="#6B8A70" stroke-width="1">
-  <rect x="34" y="105" width="154" height="58" rx="5"/>
-  <rect x="222" y="105" width="154" height="58" rx="5"/>
-  <rect x="410" y="105" width="154" height="58" rx="5"/>
-  <rect x="598" y="105" width="154" height="58" rx="5"/>
-  <rect x="786" y="105" width="154" height="58" rx="5"/>
-  <rect x="974" y="105" width="192" height="58" rx="5"/>
- </g>
- <g fill="none" stroke="#D9FF58" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M188 134h34m-6-5 6 5-6 5M376 134h34m-6-5 6 5-6 5M564 134h34m-6-5 6 5-6 5M752 134h34m-6-5 6 5-6 5M940 134h34m-6-5 6 5-6 5"/>
- </g>
- <g fill="#EAF0E8" text-anchor="middle">
-  <text x="111" y="129" font-size="12" font-weight="700">Coordinator</text><text x="111" y="146" font-size="10" fill="#9BAC9F">creates task leases</text>
-  <text x="299" y="129" font-size="12" font-weight="700">Peer discovery</text><text x="299" y="146" font-size="10" fill="#9BAC9F">Nearby / Android NSD</text>
-  <text x="487" y="129" font-size="12" font-weight="700">Worker phones</text><text x="487" y="146" font-size="10" fill="#9BAC9F">claim leased jobs</text>
-  <text x="675" y="129" font-size="12" font-weight="700">On-device OCR</text><text x="675" y="146" font-size="10" fill="#9BAC9F">ML Kit / Latin + Devanagari</text>
-  <text x="863" y="129" font-size="12" font-weight="700">Result verification</text><text x="863" y="146" font-size="10" fill="#9BAC9F">SHA-256 / retries</text>
-  <text x="1070" y="129" font-size="12" font-weight="700">Local persistence</text><text x="1070" y="146" font-size="10" fill="#9BAC9F">Room transaction</text>
- </g>
- <text x="34" y="183" fill="#82948A" font-size="10">CONSTRAINTS</text>
- <text x="150" y="183" fill="#B7C4BA" font-size="10">unreliable radios · battery / thermal state · duplicate delivery · no cloud dependency</text>
- <path d="M34 198H1166" stroke="#35443A"/>
+<!-- Background & Atmospheric Glows -->
+<rect width="1200" height="540" rx="16" fill="url(#bg)"/>
+<rect width="1200" height="540" rx="16" fill="url(#dots)"/>
+<rect width="1200" height="540" rx="16" fill="url(#glowLime)"/>
+<rect width="1200" height="540" rx="16" fill="url(#glowCyan)"/>
+<rect width="1200" height="540" rx="16" fill="url(#glowCoral)"/>
+<rect x="0.75" y="0.75" width="1198.5" height="538.5" rx="15.5" fill="none" stroke="#2D3B34" stroke-width="1.5"/>
 
- <!-- ResilTrace -->
- <text x="34" y="231" fill="#62D9D0" font-size="18" font-weight="700">02</text>
- <text x="76" y="231" fill="#F2F3EB" font-size="16" font-weight="700">RESILTRACE</text>
- <text x="230" y="231" fill="#91A197" font-size="10" letter-spacing="1.2">ANDROID FAILURE &amp; RECOVERY VERIFICATION</text>
- <g fill="#14201F" stroke="#4F8F8A" stroke-width="1">
-  <rect x="34" y="253" width="154" height="58" rx="5"/>
-  <rect x="222" y="253" width="154" height="58" rx="5"/>
-  <rect x="410" y="253" width="154" height="58" rx="5"/>
-  <rect x="598" y="253" width="154" height="58" rx="5"/>
-  <rect x="786" y="253" width="154" height="58" rx="5"/>
-  <rect x="974" y="253" width="192" height="58" rx="5"/>
- </g>
- <g fill="none" stroke="#62D9D0" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M188 282h34m-6-5 6 5-6 5M376 282h34m-6-5 6 5-6 5M564 282h34m-6-5 6 5-6 5M752 282h34m-6-5 6 5-6 5M940 282h34m-6-5 6 5-6 5"/>
- </g>
- <g fill="#EAF0E8" text-anchor="middle">
-  <text x="111" y="277" font-size="12" font-weight="700">Scenario YAML</text><text x="111" y="294" font-size="10" fill="#9BAC9F">seed + invariants</text>
-  <text x="299" y="277" font-size="12" font-weight="700">Fault labs</text><text x="299" y="294" font-size="10" fill="#9BAC9F">network / lifecycle / power</text>
-  <text x="487" y="277" font-size="12" font-weight="700">Device runner</text><text x="487" y="294" font-size="10" fill="#9BAC9F">ADB / Maestro / UI Automator</text>
-  <text x="675" y="277" font-size="12" font-weight="700">State probes</text><text x="675" y="294" font-size="10" fill="#9BAC9F">UI + instrumentation + fixture</text>
-  <text x="863" y="277" font-size="12" font-weight="700">Invariant checks</text><text x="863" y="294" font-size="10" fill="#9BAC9F">pass / fail / unknown</text>
-  <text x="1070" y="277" font-size="12" font-weight="700">Evidence bundle</text><text x="1070" y="294" font-size="10" fill="#9BAC9F">report / replay / cleanup</text>
- </g>
- <text x="34" y="331" fill="#82948A" font-size="10">OUTCOME MODEL</text>
- <text x="150" y="331" fill="#B7C4BA" font-size="10">PASS · FAIL · INCONCLUSIVE · UNSUPPORTED — uncertainty is not silently counted as success</text>
- <path d="M34 346H1166" stroke="#35443A"/>
+<!-- Top Studio Bar -->
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <circle cx="38" cy="30" r="4" fill="#D9FF58" filter="url(#softGlow)"/>
+  <text x="52" y="34" fill="#D9FF58" font-size="11" font-weight="700" letter-spacing="2">SYSTEMS ARCHITECTURE / 03 PIPELINES</text>
+  <text x="1166" y="34" text-anchor="end" fill="#7D9186" font-size="10" letter-spacing="1.5">PRODUCTION &amp; RESEARCH FLOWS</text>
+</g>
+<line x1="34" y1="50" x2="1166" y2="50" stroke="#26332C" stroke-width="1"/>
 
- <!-- QTransit -->
- <text x="34" y="379" fill="#FF805F" font-size="18" font-weight="700">03</text>
- <text x="76" y="379" fill="#F2F3EB" font-size="16" font-weight="700">Q-TRANSIT</text>
- <text x="230" y="379" fill="#91A197" font-size="10" letter-spacing="1.2">TRAFFIC DIGITAL TWIN &amp; OPTIMISATION</text>
- <g fill="#211A17" stroke="#A36A54" stroke-width="1">
-  <rect x="34" y="401" width="154" height="48" rx="5"/>
-  <rect x="222" y="401" width="154" height="48" rx="5"/>
-  <rect x="410" y="401" width="154" height="48" rx="5"/>
-  <rect x="598" y="401" width="154" height="48" rx="5"/>
-  <rect x="786" y="401" width="154" height="48" rx="5"/>
-  <rect x="974" y="401" width="192" height="48" rx="5"/>
- </g>
- <g fill="none" stroke="#FF805F" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
-  <path d="M188 425h34m-6-5 6 5-6 5M376 425h34m-6-5 6 5-6 5M564 425h34m-6-5 6 5-6 5M752 425h34m-6-5 6 5-6 5M940 425h34m-6-5 6 5-6 5"/>
- </g>
- <g fill="#F2EAE5" text-anchor="middle">
-  <text x="111" y="421" font-size="12" font-weight="700">SUMO / TraCI</text>
-  <text x="299" y="421" font-size="12" font-weight="700">Twin state</text>
-  <text x="487" y="421" font-size="12" font-weight="700">Prediction</text>
-  <text x="675" y="421" font-size="12" font-weight="700">AT-DQPSO</text>
-  <text x="863" y="421" font-size="12" font-weight="700">Route / signal</text>
-  <text x="1070" y="421" font-size="12" font-weight="700">Measure again</text>
- </g>
+<!-- ==================== 01 NODEMELD ==================== -->
+<g transform="translate(0, 66)">
+  <rect x="34" y="2" width="32" height="22" rx="4" fill="#D9FF58" fill-opacity="0.14" stroke="#D9FF58" stroke-opacity="0.45"/>
+  <text x="50" y="17" text-anchor="middle" fill="#D9FF58" font-family="ui-monospace, monospace" font-size="11" font-weight="700">01</text>
+  <text x="78" y="18" fill="#F2F5EF" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="700" letter-spacing="0.4">NODEMELD</text>
+  <text x="184" y="17" fill="#8A9C91" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="1.2">PEER-TO-PEER ANDROID COMPUTING</text>
+  <rect x="976" y="2" width="190" height="22" rx="11" fill="#141E19" stroke="#2F4237"/>
+  <text x="1071" y="16" text-anchor="middle" fill="#A6BAAC" font-family="ui-monospace, monospace" font-size="9.5">NO CLOUD · ON-DEVICE ML</text>
+
+  <!-- Connectors -->
+  <g fill="none" stroke="#D9FF58" stroke-opacity="0.55" stroke-width="1.6" stroke-linecap="round">
+    <path d="M188 68 C202 68, 206 68, 220 68"/>
+    <path d="M376 68 C390 68, 394 68, 408 68"/>
+    <path d="M564 68 C578 68, 582 68, 596 68"/>
+    <path d="M752 68 C766 68, 770 68, 784 68"/>
+    <path d="M940 68 C954 68, 958 68, 972 68"/>
+  </g>
+  <g fill="#D9FF58" filter="url(#softGlow)">
+    <circle cx="220" cy="68" r="2.5"/><circle cx="408" cy="68" r="2.5"/><circle cx="596" cy="68" r="2.5"/><circle cx="784" cy="68" r="2.5"/><circle cx="972" cy="68" r="2.5"/>
+  </g>
+
+  <!-- Cards -->
+  <g>
+    <rect x="34" y="36" width="154" height="64" rx="8" fill="url(#cardGlass)" stroke="#3B5243"/>
+    <rect x="34" y="36" width="154" height="3" rx="1.5" fill="#D9FF58" fill-opacity="0.75"/>
+    <rect x="222" y="36" width="154" height="64" rx="8" fill="url(#cardGlass)" stroke="#3B5243"/>
+    <rect x="410" y="36" width="154" height="64" rx="8" fill="url(#cardGlass)" stroke="#3B5243"/>
+    <rect x="598" y="36" width="154" height="64" rx="8" fill="url(#cardGlass)" stroke="#3B5243"/>
+    <rect x="786" y="36" width="154" height="64" rx="8" fill="url(#cardGlass)" stroke="#3B5243"/>
+    <rect x="974" y="36" width="192" height="64" rx="8" fill="url(#cardGlass)" stroke="#4C6B57"/>
+  </g>
+  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+    <text x="111" y="62" fill="#F2F5EF" font-size="12.5" font-weight="700">Coordinator</text>
+    <text x="111" y="81" fill="#95A89C" font-size="10.5">creates task leases</text>
+    <text x="299" y="62" fill="#F2F5EF" font-size="12.5" font-weight="700">Peer Discovery</text>
+    <text x="299" y="81" fill="#95A89C" font-size="10.5">Nearby · Android NSD</text>
+    <text x="487" y="62" fill="#F2F5EF" font-size="12.5" font-weight="700">Worker Phones</text>
+    <text x="487" y="81" fill="#95A89C" font-size="10.5">claim leased jobs</text>
+    <text x="675" y="62" fill="#F2F5EF" font-size="12.5" font-weight="700">On-Device OCR</text>
+    <text x="675" y="81" fill="#95A89C" font-size="10.5">ML Kit · Latin + Devanagari</text>
+    <text x="863" y="62" fill="#F2F5EF" font-size="12.5" font-weight="700">Verification</text>
+    <text x="863" y="81" fill="#95A89C" font-size="10.5">SHA-256 · ECDH + GCM</text>
+    <text x="1070" y="62" fill="#D9FF58" font-size="12.5" font-weight="700">Local Persistence</text>
+    <text x="1070" y="81" fill="#A9BCB0" font-size="10.5">Room atomic transactions</text>
+  </g>
+  <text x="34" y="122" fill="#6E8276" font-family="ui-monospace, monospace" font-size="9.5">CONSTRAINTS:</text>
+  <text x="118" y="122" fill="#A8B8AE" font-family="ui-monospace, monospace" font-size="9.5">unreliable radios · battery &amp; thermal throttling · duplicate delivery · numeric pairing</text>
+</g>
+
+<line x1="34" y1="208" x2="1166" y2="208" stroke="#222E28" stroke-width="1"/>
+
+<!-- ==================== 02 RESILTRACE ==================== -->
+<g transform="translate(0, 224)">
+  <rect x="34" y="2" width="32" height="22" rx="4" fill="#62D9D0" fill-opacity="0.14" stroke="#62D9D0" stroke-opacity="0.45"/>
+  <text x="50" y="17" text-anchor="middle" fill="#62D9D0" font-family="ui-monospace, monospace" font-size="11" font-weight="700">02</text>
+  <text x="78" y="18" fill="#F2F5EF" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="700" letter-spacing="0.4">RESILTRACE</text>
+  <text x="196" y="17" fill="#8A9C91" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="1.2">ANDROID FAILURE &amp; RECOVERY VERIFICATION</text>
+  <rect x="932" y="2" width="234" height="22" rx="11" fill="#111E20" stroke="#2D4A4C"/>
+  <text x="1049" y="16" text-anchor="middle" fill="#62D9D0" font-family="ui-monospace, monospace" font-size="9.5">PASS · FAIL · INCONCLUSIVE · UNSUPPORTED</text>
+
+  <!-- Connectors -->
+  <g fill="none" stroke="#62D9D0" stroke-opacity="0.55" stroke-width="1.6" stroke-linecap="round">
+    <path d="M188 68 C202 68, 206 68, 220 68"/>
+    <path d="M376 68 C390 68, 394 68, 408 68"/>
+    <path d="M564 68 C578 68, 582 68, 596 68"/>
+    <path d="M752 68 C766 68, 770 68, 784 68"/>
+    <path d="M940 68 C954 68, 958 68, 972 68"/>
+  </g>
+  <g fill="#62D9D0" filter="url(#softGlow)">
+    <circle cx="220" cy="68" r="2.5"/><circle cx="408" cy="68" r="2.5"/><circle cx="596" cy="68" r="2.5"/><circle cx="784" cy="68" r="2.5"/><circle cx="972" cy="68" r="2.5"/>
+  </g>
+
+  <!-- Cards -->
+  <g>
+    <rect x="34" y="36" width="154" height="64" rx="8" fill="url(#cardGlassCyan)" stroke="#335457"/>
+    <rect x="34" y="36" width="154" height="3" rx="1.5" fill="#62D9D0" fill-opacity="0.75"/>
+    <rect x="222" y="36" width="154" height="64" rx="8" fill="url(#cardGlassCyan)" stroke="#335457"/>
+    <rect x="410" y="36" width="154" height="64" rx="8" fill="url(#cardGlassCyan)" stroke="#335457"/>
+    <rect x="598" y="36" width="154" height="64" rx="8" fill="url(#cardGlassCyan)" stroke="#335457"/>
+    <rect x="786" y="36" width="154" height="64" rx="8" fill="url(#cardGlassCyan)" stroke="#335457"/>
+    <rect x="974" y="36" width="192" height="64" rx="8" fill="url(#cardGlassCyan)" stroke="#426D70"/>
+  </g>
+  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+    <text x="111" y="62" fill="#F2F5EF" font-size="12.5" font-weight="700">Scenario YAML</text>
+    <text x="111" y="81" fill="#92AAAC" font-size="10.5">seeded actions + rules</text>
+    <text x="299" y="62" fill="#F2F5EF" font-size="12.5" font-weight="700">Fault Labs</text>
+    <text x="299" y="81" fill="#92AAAC" font-size="10.5">net · lifecycle · power</text>
+    <text x="487" y="62" fill="#F2F5EF" font-size="12.5" font-weight="700">Device Runner</text>
+    <text x="487" y="81" fill="#92AAAC" font-size="10.5">ADB · Maestro · UIAuto</text>
+    <text x="675" y="62" fill="#F2F5EF" font-size="12.5" font-weight="700">State Probes</text>
+    <text x="675" y="81" fill="#92AAAC" font-size="10.5">UI + Kotlin SDK + fixture</text>
+    <text x="863" y="62" fill="#F2F5EF" font-size="12.5" font-weight="700">Invariants</text>
+    <text x="863" y="81" fill="#92AAAC" font-size="10.5">pass / fail / unknown</text>
+    <text x="1070" y="62" fill="#62D9D0" font-size="12.5" font-weight="700">Evidence Bundle</text>
+    <text x="1070" y="81" fill="#9EC0C2" font-size="10.5">HTML · replay · LIFO reset</text>
+  </g>
+  <text x="34" y="122" fill="#6E8276" font-family="ui-monospace, monospace" font-size="9.5">GUARANTEE:</text>
+  <text x="112" y="122" fill="#A8B8AE" font-family="ui-monospace, monospace" font-size="9.5">uncertainty is never silently counted as a pass · LIFO cleanup restores device state</text>
+</g>
+
+<line x1="34" y1="366" x2="1166" y2="366" stroke="#222E28" stroke-width="1"/>
+
+<!-- ==================== 03 QROUTE ==================== -->
+<g transform="translate(0, 382)">
+  <rect x="34" y="2" width="32" height="22" rx="4" fill="#FF805F" fill-opacity="0.14" stroke="#FF805F" stroke-opacity="0.45"/>
+  <text x="50" y="17" text-anchor="middle" fill="#FF805F" font-family="ui-monospace, monospace" font-size="11" font-weight="700">03</text>
+  <text x="78" y="18" fill="#F2F5EF" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="16" font-weight="700" letter-spacing="0.4">QROUTE</text>
+  <text x="164" y="17" fill="#8A9C91" font-family="ui-monospace, monospace" font-size="10.5" letter-spacing="1.2">TRAFFIC DIGITAL TWIN &amp; DYNAMIC REROUTING</text>
+  <rect x="962" y="2" width="204" height="22" rx="11" fill="#211614" stroke="#5A372E"/>
+  <text x="1064" y="16" text-anchor="middle" fill="#FF805F" font-family="ui-monospace, monospace" font-size="9.5">REAL-TIME WEBSOCKET LOOP</text>
+
+  <!-- Connectors -->
+  <g fill="none" stroke="#FF805F" stroke-opacity="0.55" stroke-width="1.6" stroke-linecap="round">
+    <path d="M188 68 C202 68, 206 68, 220 68"/>
+    <path d="M376 68 C390 68, 394 68, 408 68"/>
+    <path d="M564 68 C578 68, 582 68, 596 68"/>
+    <path d="M752 68 C766 68, 770 68, 784 68"/>
+    <path d="M940 68 C954 68, 958 68, 972 68"/>
+  </g>
+  <g fill="#FF805F" filter="url(#softGlow)">
+    <circle cx="220" cy="68" r="2.5"/><circle cx="408" cy="68" r="2.5"/><circle cx="596" cy="68" r="2.5"/><circle cx="784" cy="68" r="2.5"/><circle cx="972" cy="68" r="2.5"/>
+  </g>
+
+  <!-- Cards -->
+  <g>
+    <rect x="34" y="36" width="154" height="64" rx="8" fill="url(#cardGlassCoral)" stroke="#5E3D34"/>
+    <rect x="34" y="36" width="154" height="3" rx="1.5" fill="#FF805F" fill-opacity="0.75"/>
+    <rect x="222" y="36" width="154" height="64" rx="8" fill="url(#cardGlassCoral)" stroke="#5E3D34"/>
+    <rect x="410" y="36" width="154" height="64" rx="8" fill="url(#cardGlassCoral)" stroke="#5E3D34"/>
+    <rect x="598" y="36" width="154" height="64" rx="8" fill="url(#cardGlassCoral)" stroke="#5E3D34"/>
+    <rect x="786" y="36" width="154" height="64" rx="8" fill="url(#cardGlassCoral)" stroke="#5E3D34"/>
+    <rect x="974" y="36" width="192" height="64" rx="8" fill="url(#cardGlassCoral)" stroke="#7A4E42"/>
+  </g>
+  <g text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif">
+    <text x="111" y="62" fill="#F2F5EF" font-size="12.5" font-weight="700">SUMO / TraCI</text>
+    <text x="111" y="81" fill="#BCA299" font-size="10.5">live edges + incidents</text>
+    <text x="299" y="62" fill="#F2F5EF" font-size="12.5" font-weight="700">Twin State</text>
+    <text x="299" y="81" fill="#BCA299" font-size="10.5">PostGIS · SQLite ORM</text>
+    <text x="487" y="62" fill="#F2F5EF" font-size="12.5" font-weight="700">ML Prediction</text>
+    <text x="487" y="81" fill="#BCA299" font-size="10.5">T+10m traffic horizon</text>
+    <text x="675" y="62" fill="#F2F5EF" font-size="12.5" font-weight="700">AT-DQPSO</text>
+    <text x="675" y="81" fill="#BCA299" font-size="10.5">VRP re-optimisation</text>
+    <text x="863" y="62" fill="#F2F5EF" font-size="12.5" font-weight="700">WebSockets</text>
+    <text x="863" y="81" fill="#BCA299" font-size="10.5">GeoJSON route push</text>
+    <text x="1070" y="62" fill="#FF805F" font-size="12.5" font-weight="700">Control Dashboard</text>
+    <text x="1070" y="81" fill="#D1B3A9" font-size="10.5">Leaflet + convergence</text>
+  </g>
+  <text x="34" y="122" fill="#6E8276" font-family="ui-monospace, monospace" font-size="9.5">ALGORITHMS:</text>
+  <text x="118" y="122" fill="#A8B8AE" font-family="ui-monospace, monospace" font-size="9.5">Adaptive D-QPSO · QPSO · PSO · Genetic Algorithm · Ant Colony Optimisation</text>
 </g>
 </svg>

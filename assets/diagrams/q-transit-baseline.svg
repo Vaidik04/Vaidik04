@@ -1,29 +1,87 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="310" viewBox="0 0 1100 310" role="img" aria-labelledby="title desc">
-<title id="title">Q-Transit LightGBM baseline evaluation</title>
-<desc id="desc">MAPE and R squared at five, ten, and fifteen minute horizons using synthetic traffic data and a time-ordered evaluation split.</desc>
-<rect width="1100" height="310" rx="12" fill="#0D1312" stroke="#3B4B41"/>
-<g font-family="Arial,Helvetica,sans-serif">
- <text x="32" y="34" fill="#D9FF58" font-size="10" font-weight="700" letter-spacing="2">Q-TRANSIT / BASELINE EVALUATION</text>
- <text x="32" y="67" fill="#F2F3EB" font-size="23" font-weight="700">Forecast error rises with the horizon.</text>
- <text x="32" y="89" fill="#91A197" font-size="11">LightGBM · synthetic traffic data · chronological 70 / 15 / 15 split</text>
- <path d="M32 108H1068" stroke="#3B4B41"/>
- <text x="32" y="135" fill="#91A197" font-size="10" font-weight="700" letter-spacing="1.5">HORIZON</text>
- <text x="225" y="135" fill="#91A197" font-size="10" font-weight="700" letter-spacing="1.5">MEAN ABSOLUTE PERCENTAGE ERROR</text>
- <text x="835" y="135" fill="#91A197" font-size="10" font-weight="700" letter-spacing="1.5">R²</text>
- <g fill="#EAF0E8" font-size="14" font-weight="700">
-  <text x="32" y="176">05 MIN</text><text x="32" y="221">10 MIN</text><text x="32" y="266">15 MIN</text>
- </g>
- <g fill="#26332C"><rect x="225" y="153" width="500" height="22" rx="3"/><rect x="225" y="198" width="500" height="22" rx="3"/><rect x="225" y="243" width="500" height="22" rx="3"/></g>
- <g>
-  <rect x="225" y="153" width="303" height="22" rx="3" fill="#D9FF58"/>
-  <rect x="225" y="198" width="353" height="22" rx="3" fill="#62D9D0"/>
-  <rect x="225" y="243" width="396" height="22" rx="3" fill="#FF805F"/>
- </g>
- <g fill="#F2F3EB" font-size="13" font-weight="700">
-  <text x="741" y="170">6.05%</text><text x="741" y="215">7.05%</text><text x="741" y="260">7.91%</text>
-  <text x="835" y="170">0.889</text><text x="835" y="215">0.872</text><text x="835" y="260">0.857</text>
- </g>
- <path d="M814 148V276M32 282H1068" stroke="#3B4B41"/>
- <text x="32" y="300" fill="#84968A" font-size="9">12,860 held-out rows · metrics from repository evaluation artifact · not live-city traffic or field deployment</text>
+<svg xmlns="http://www.w3.org/2000/svg" width="1100" height="340" viewBox="0 0 1100 340" role="img" aria-labelledby="title desc">
+<title id="title">QRoute LightGBM baseline evaluation</title>
+<desc id="desc">MAPE and R squared at five, ten, and fifteen minute horizons using synthetic traffic data and a chronological evaluation split.</desc>
+<defs>
+  <linearGradient id="chartBg" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0%" stop-color="#080D0C"/>
+    <stop offset="100%" stop-color="#0D1412"/>
+  </linearGradient>
+  <linearGradient id="barLime" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#9DC936"/>
+    <stop offset="100%" stop-color="#D9FF58"/>
+  </linearGradient>
+  <linearGradient id="barCyan" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#2FA39B"/>
+    <stop offset="100%" stop-color="#62D9D0"/>
+  </linearGradient>
+  <linearGradient id="barCoral" x1="0" y1="0" x2="1" y2="0">
+    <stop offset="0%" stop-color="#D95738"/>
+    <stop offset="100%" stop-color="#FF805F"/>
+  </linearGradient>
+  <pattern id="chartGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+    <path d="M24 0H0V24" fill="none" stroke="#9EB3A6" stroke-opacity="0.05" stroke-width="1"/>
+  </pattern>
+</defs>
+
+<rect width="1100" height="340" rx="16" fill="url(#chartBg)"/>
+<rect width="1100" height="340" rx="16" fill="url(#chartGrid)"/>
+<rect x="0.75" y="0.75" width="1098.5" height="338.5" rx="15.5" fill="none" stroke="#2D3B34" stroke-width="1.5"/>
+
+<!-- Header -->
+<g font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">
+  <circle cx="38" cy="34" r="3.5" fill="#D9FF58"/>
+  <text x="50" y="38" fill="#D9FF58" font-size="10.5" font-weight="700" letter-spacing="2">QROUTE / BASELINE EVALUATION</text>
+  <rect x="850" y="21" width="216" height="24" rx="12" fill="#131C18" stroke="#2E3D35"/>
+  <text x="958" y="37" text-anchor="middle" fill="#9FB2A6" font-size="10">70 / 15 / 15 CHRONOLOGICAL</text>
 </g>
+<text x="34" y="72" fill="#F4F6F0" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, sans-serif" font-size="22" font-weight="700">Forecast error rises cleanly with horizon.</text>
+<text x="34" y="94" fill="#8A9C91" font-family="ui-monospace, monospace" font-size="11">LightGBM · 59,980 train rows · 12,860 held-out test rows · leakage-tested</text>
+<line x1="34" y1="114" x2="1066" y2="114" stroke="#26332C" stroke-width="1"/>
+
+<!-- Column Headers -->
+<g font-family="ui-monospace, monospace" font-size="10" font-weight="700" fill="#7D9186" letter-spacing="1.5">
+  <text x="34" y="142">HORIZON</text>
+  <text x="200" y="142">MEAN ABSOLUTE PERCENTAGE ERROR (MAPE)</text>
+  <text x="880" y="142">R² SCORE</text>
+</g>
+
+<!-- Vertical Grid Guides -->
+<g stroke="#222E28" stroke-dasharray="3 3" stroke-width="1">
+  <line x1="325" y1="154" x2="325" y2="286"/>
+  <line x1="450" y1="154" x2="450" y2="286"/>
+  <line x1="575" y1="154" x2="575" y2="286"/>
+  <line x1="700" y1="154" x2="700" y2="286"/>
+</g>
+
+<!-- Row 1: 05 MIN -->
+<rect x="34" y="160" width="96" height="32" rx="6" fill="#131D18" stroke="#314238"/>
+<text x="82" y="181" text-anchor="middle" fill="#F2F5EF" font-family="ui-monospace, monospace" font-size="13" font-weight="700">05 MIN</text>
+<rect x="200" y="164" width="520" height="24" rx="5" fill="#16201C" stroke="#26362E"/>
+<rect x="200" y="164" width="315" height="24" rx="5" fill="url(#barLime)"/>
+<text x="738" y="181" fill="#D9FF58" font-family="ui-monospace, monospace" font-size="14" font-weight="700">6.05%</text>
+<rect x="880" y="160" width="96" height="32" rx="6" fill="#131D18" stroke="#314238"/>
+<text x="928" y="181" text-anchor="middle" fill="#F2F5EF" font-family="ui-monospace, monospace" font-size="14" font-weight="700">0.889</text>
+
+<!-- Row 2: 10 MIN -->
+<rect x="34" y="206" width="96" height="32" rx="6" fill="#121C1E" stroke="#2C4446"/>
+<text x="82" y="227" text-anchor="middle" fill="#F2F5EF" font-family="ui-monospace, monospace" font-size="13" font-weight="700">10 MIN</text>
+<rect x="200" y="210" width="520" height="24" rx="5" fill="#16201C" stroke="#26362E"/>
+<rect x="200" y="210" width="367" height="24" rx="5" fill="url(#barCyan)"/>
+<text x="738" y="227" fill="#62D9D0" font-family="ui-monospace, monospace" font-size="14" font-weight="700">7.05%</text>
+<rect x="880" y="206" width="96" height="32" rx="6" fill="#121C1E" stroke="#2C4446"/>
+<text x="928" y="227" text-anchor="middle" fill="#F2F5EF" font-family="ui-monospace, monospace" font-size="14" font-weight="700">0.872</text>
+
+<!-- Row 3: 15 MIN -->
+<rect x="34" y="252" width="96" height="32" rx="6" fill="#1E1614" stroke="#4D342E"/>
+<text x="82" y="273" text-anchor="middle" fill="#F2F5EF" font-family="ui-monospace, monospace" font-size="13" font-weight="700">15 MIN</text>
+<rect x="200" y="256" width="520" height="24" rx="5" fill="#16201C" stroke="#26362E"/>
+<rect x="200" y="256" width="411" height="24" rx="5" fill="url(#barCoral)"/>
+<text x="738" y="273" fill="#FF805F" font-family="ui-monospace, monospace" font-size="14" font-weight="700">7.91%</text>
+<rect x="880" y="252" width="96" height="32" rx="6" fill="#1E1614" stroke="#4D342E"/>
+<text x="928" y="273" text-anchor="middle" fill="#F2F5EF" font-family="ui-monospace, monospace" font-size="14" font-weight="700">0.857</text>
+
+<!-- Footer -->
+<line x1="846" y1="154" x2="846" y2="288" stroke="#26332C" stroke-width="1"/>
+<line x1="34" y1="302" x2="1066" y2="302" stroke="#26332C" stroke-width="1"/>
+<text x="34" y="322" fill="#768A7E" font-family="ui-monospace, monospace" font-size="9.5">SOURCE: q-transit-nexus evaluation artifact · synthetic traffic simulation · not live-city field telemetry</text>
 </svg>
