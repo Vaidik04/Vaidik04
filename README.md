@@ -3,20 +3,20 @@
 </div>
 
 <div align="center">
-  <a href="https://vaidikgandhi.vercel.app"><strong>PORTFOLIO</strong></a> &nbsp;·&nbsp;
-  <a href="https://www.vaidiktech.app"><strong>VAIDIKTECH</strong></a> &nbsp;·&nbsp;
-  <a href="https://www.vaidikratnam.com"><strong>VAIDIKRATNAM</strong></a> &nbsp;·&nbsp;
-  <a href="https://www.linkedin.com/in/vaidik-gandhi-395b11378"><strong>LINKEDIN</strong></a> &nbsp;·&nbsp;
-  <a href="mailto:vaidik.gandhi1@gmail.com"><strong>EMAIL</strong></a>
+  <a href="https://vaidikgandhi.vercel.app"><strong>Portfolio</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.vaidiktech.app"><strong>VaidikTech</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.vaidikratnam.com"><strong>VaidikRatnam</strong></a> &nbsp;·&nbsp;
+  <a href="https://www.linkedin.com/in/vaidik-gandhi-395b11378"><strong>LinkedIn</strong></a> &nbsp;·&nbsp;
+  <a href="mailto:vaidik.gandhi1@gmail.com"><strong>Email</strong></a>
 </div>
 
 <p align="center">
   <sub>
-    <a href="#01--shipped-products--vaidiktech">PRODUCTS</a> &nbsp;/&nbsp;
-    <a href="#02--systems-reliability--developer-tooling">SYSTEMS</a> &nbsp;/&nbsp;
-    <a href="#03--applied-ai-diagnostics--quantitative-systems">APPLIED AI</a> &nbsp;/&nbsp;
-    <a href="#04--engineering-principles--stack">PRINCIPLES</a> &nbsp;/&nbsp;
-    <a href="#05--beyond-software">WEB &amp; ARCHIVE</a>
+    <a href="#01--shipped-products--vaidiktech">Products</a> &nbsp;/&nbsp;
+    <a href="#02--systems-reliability--developer-tooling">Systems</a> &nbsp;/&nbsp;
+    <a href="#03--applied-ai-diagnostics--quantitative-systems">Applied AI</a> &nbsp;/&nbsp;
+    <a href="#04--how-i-build--stack">How I Build</a> &nbsp;/&nbsp;
+    <a href="#05--beyond-software">Web &amp; Archive</a>
   </sub>
 </p>
 
@@ -24,9 +24,9 @@
 
 ## About
 
-I'm **Vaidik Gandhi**, a Computer Science & Engineering (AI & ML) student at **LNCT, Bhopal**, and the independent founder of **[VaidikTech](https://www.vaidiktech.app)**.
+I'm **Vaidik Gandhi**, a Computer Science & Engineering (AI & ML) student at **LNCT, Bhopal**, and the person behind **[VaidikTech](https://www.vaidiktech.app)**.
 
-Most of my work begins with a concrete constraint: **unreliable connectivity**, **sensitive records that shouldn't leave the device**, **financial math that can't tolerate floating-point drift**, or **software that must prove it actually recovered after a failure**. On one side, I ship offline-first Android software for Indian trades and professions. On the other, I build testing harnesses, peer-to-peer runtimes, developer continuity tools, and simulation/AI engines.
+I like building software that has to deal with real messiness: spotty internet, data that should never leave someone's phone, money math where floating-point rounding breaks trust, and apps that need to recover cleanly when they get killed mid-task. On one side, I ship offline-first Android apps for local businesses and advocates. On the other, I build testing tools, peer-to-peer runtimes, developer utilities, and simulation projects.
 
 <table>
   <tr>
@@ -53,14 +53,14 @@ Most of my work begins with a concrete constraint: **unreliable connectivity**, 
   </tr>
 </table>
 
-<sub><strong>Primary stack:</strong> Kotlin · Python · Java · TypeScript · Jetpack Compose · Room / SQLCipher · FastAPI · Next.js · PostgreSQL (<code>pgvector</code>, PostGIS)</sub><br/>
-<sub><em>Download figures reflect Google Play's public display thresholds as of 20 December 2026 (Girvi 100+, JewelBill 100+, AdvoKosh 50+)—not active-user counts.</em></sub>
+<sub><strong>What I reach for most:</strong> Kotlin · Python · Java · TypeScript · Jetpack Compose · Room / SQLCipher · FastAPI · Next.js · PostgreSQL (<code>pgvector</code>, PostGIS)</sub><br/>
+<sub><em>Download numbers are Google Play's public threshold labels as of 20 December 2026 (Girvi 100+, JewelBill 100+, AdvoKosh 50+), not active-user counts.</em></sub>
 
 ---
 
 ## 01 — Shipped Products · VaidikTech
 
-Three native Android apps built for three distinct professions—published under **[VaidikTech](https://www.vaidiktech.app)** and designed to work **offline-first** on real shop and court devices.
+Three Android apps I built for real trades and daily workflows, published under **[VaidikTech](https://www.vaidiktech.app)**. All three work offline first.
 
 <table>
   <tr>
@@ -72,8 +72,8 @@ Three native Android apps built for three distinct professions—published under
       <sub>THE PLEDGE LEDGER</sub><br/>
       <sub>100+ GOOGLE PLAY DOWNLOADS</sub><br/><br/>
       <a href="https://play.google.com/store/apps/details?id=com.girvi.app"><img src="./assets/products/girvi-dashboard.png" width="188" alt="Girvi Android dashboard" /></a>
-      <p align="left">Offline gold-loan and collateral ledger with simple/compound interest, renewals, top-ups, partial payments, and CameraX pledge records.</p>
-      <p align="left"><strong>Engineering:</strong> Zero <code>INTERNET</code> permission · 64-bit integer paise math (no float drift).</p>
+      <p align="left">An offline gold-loan and collateral ledger covering simple and compound interest, renewals, top-ups, partial payments, and CameraX pledge records.</p>
+      <p align="left">Built with zero <code>INTERNET</code> permission and 64-bit integer paise math so totals never drift.</p>
       <p align="left"><sub>KOTLIN · ROOM · MVVM · CAMERAX</sub></p>
       <p><a href="https://play.google.com/store/apps/details?id=com.girvi.app">GOOGLE PLAY ↗</a></p>
     </td>
@@ -85,8 +85,8 @@ Three native Android apps built for three distinct professions—published under
       <sub>THE JEWELLERY WORKSTATION</sub><br/>
       <sub>100+ GOOGLE PLAY DOWNLOADS</sub><br/><br/>
       <a href="https://play.google.com/store/apps/details?id=com.jewellery.invoice"><img src="./assets/products/jewelbill-dashboard.png" width="188" alt="JewelBill Android dashboard" /></a>
-      <p align="left">Shop billing and operations: multi-karat metal weights, old-gold exchange, customer khata, HUID, karigar, repairs, and daybook.</p>
-      <p align="left"><strong>Engineering:</strong> HSN 7113 split CGST/SGST (3% GST) · 58mm/80mm ESC/POS Bluetooth SPP printing.</p>
+      <p align="left">Billing and shop ops for jewellers: multi-karat metal weights, old-gold exchange, customer khata, HUID, karigar tracking, repairs, and daybook.</p>
+      <p align="left">Handles HSN 7113 split CGST/SGST (3% GST) and prints directly to 58mm/80mm ESC/POS thermal printers over Bluetooth SPP.</p>
       <p align="left"><sub>JAVA 17 · ROOM · MVVM · ESC/POS</sub></p>
       <p><a href="https://play.google.com/store/apps/details?id=com.jewellery.invoice">GOOGLE PLAY ↗</a></p>
     </td>
@@ -98,52 +98,46 @@ Three native Android apps built for three distinct professions—published under
       <sub>THE ADVOCATE'S CASE DESK</sub><br/>
       <sub>50+ GOOGLE PLAY DOWNLOADS</sub><br/><br/>
       <a href="https://play.google.com/store/apps/details?id=com.vakalat.app"><img src="./assets/products/advokosh-dashboard.png" width="188" alt="AdvoKosh Android dashboard" /></a>
-      <p align="left">Legal practice desk for Indian advocates: court diary, cause-list exports, limitation/§138 trackers, BCI Rule 24 fee ledgers, and BYOK drafting.</p>
-      <p align="left"><strong>Engineering:</strong> SQLCipher AES-256 bound to StrongBox/Keystore · BNS/BNSS/BSA cross-conversion.</p>
+      <p align="left">A pocket practice desk for Indian advocates: court diary, cause-list exports, limitation and §138 trackers, BCI Rule 24 fee ledgers, and optional BYOK drafting.</p>
+      <p align="left">Encrypted locally with SQLCipher AES-256 bound to StrongBox/Keystore, plus BNS/BNSS/BSA section cross-conversion.</p>
       <p align="left"><sub>KOTLIN 2.0 · COMPOSE · SQLCIPHER · HILT</sub></p>
       <p><a href="https://play.google.com/store/apps/details?id=com.vakalat.app">GOOGLE PLAY ↗</a> &nbsp;·&nbsp; <a href="https://www.vaidiktech.app/apps/advokosh/">DOCS</a></p>
     </td>
   </tr>
 </table>
 
-> **Core takeaway:** A jewellery GST invoice, a girvi pledge ledger, and a district-court case diary are not interchangeable CRUD screens. Their domain math, statutory rules, and daily habits *are* the product.
+> What surprised me most while building these: a jewellery invoice, a girvi ledger, and a court diary look similar on paper, yet none of the rules carry over. The math, paperwork, and daily habits of the trade *are* the product.
 
 ---
 
 ## 02 — Systems, Reliability & Developer Tooling
 
-Three engineering systems focused on **verifiable recovery**, **cloud-free peer cooperation**, and **deterministic project memory**.
+Projects where the interesting problem is underneath the UI: proving recovery, coordinating phones without a server, and keeping project context intact.
 
 ### [RESILTRACE](https://github.com/Vaidik04/ResilTrace) &nbsp;·&nbsp; `Python 3.11+` `Kotlin` `ADB` `Pytest`
-**Local-first Android reliability testing & recovery verification framework**
+A local-first framework for testing whether Android apps actually recover when things go wrong.
 
-> A UI toast saying *"Saved"* isn't proof that data survived a network drop, process death, or restart.
+Seeing *"Saved"* in a toast doesn't tell you if the write survived airplane mode, process death, or a restart. ResilTrace runs seeded YAML scenarios through four fault labs (`OfflineLab`, `LifecycleLab`, `PowerLab`, `PermissionLab`) using Maestro or ADB UI Automator alongside a local FastAPI + SQLite fixture.
 
-- **Four declarative fault labs:** `OfflineLab`, `LifecycleLab`, `PowerLab`, and `PermissionLab` driven by seeded YAML scenarios, Maestro CLI or ADB UI Automator fallback, and a local FastAPI + SQLite backend fixture.
-- **Rollback safety & strict verification:** Every device mutation pushes a rollback onto a LIFO `CleanupStack`. Separates *observed* UI assertions (`adapter: ui`) from *verified* persistence checks (`adapter: instrumentation` + `adapter: backend_fixture`).
-- **Four-state outcome model:** Never collapses uncertainty into a green checkmark—exit codes map strictly to **`PASS (0)` · `FAIL (1)` · `INCONCLUSIVE (3)` · `UNSUPPORTED (4)`**, bundled with redacted logcat, screenshots, timeline, `result.json`, and `report.html`.
+Every device change gets pushed onto a LIFO `CleanupStack` so the phone goes back to normal afterward. It also keeps UI observations (`adapter: ui`) separate from actual state checks (`adapter: instrumentation` and `adapter: backend_fixture`), and refuses to hide uncertainty: exit codes map strictly to `PASS (0)`, `FAIL (1)`, `INCONCLUSIVE (3)`, and `UNSUPPORTED (4)`, with redacted logcat, screenshots, timeline, `result.json`, and `report.html`.
 
 ---
 
 ### [NODEMELD](https://github.com/Vaidik04/NodeMeld) &nbsp;·&nbsp; `Kotlin 2.0` `Compose` `Room v3` `ML Kit`
-**Peer-to-peer Android cluster for offline image processing & OCR**
+An Android app that lets nearby phones split up image-processing and OCR work over local Wi-Fi or Bluetooth with no internet.
 
-> Can nearby Android phones cooperate on useful ML work over local Wi-Fi or Bluetooth—with zero internet?
+One phone coordinates and hands out leased jobs over Google Nearby Connections (`P2P_CLUSTER`, `19.3.0`) or local Wi-Fi sockets discovered via Android NSD, gated by numeric pairing. Under the hood it uses Room v3 atomic transactions, ECDH P-256 + AES-256-GCM socket encryption, SHA-256 result checks, Kahn DAG scheduling, and battery/thermal throttling.
 
-- **Local swarm & dual transport:** Coordinator/worker lease model over Google Nearby Connections (`P2P_CLUSTER`, `19.3.0`) and optional local Wi-Fi sockets via Android NSD, gated by numeric pairing confirmation.
-- **Hardened execution:** Room v3 atomic transactions, **ECDH P-256 + AES-256-GCM** encrypted socket transport, **SHA-256** result verification, **Kahn DAG** workflow scheduling, and battery/thermal-aware concurrency throttling.
-- **On-device ML:** Bundled ML Kit Text Recognition (`16.0.1`) for **Latin and Devanagari** scripts with no post-install cloud downloads; ships with architecture docs, ADRs, wire protocol, threat model, and a digital-twin simulator.
+Text recognition runs on bundled ML Kit (`16.0.1`) for Latin and Devanagari scripts, so nothing leaves the room. The repo also includes ADRs, wire protocol specs, a threat model, and a digital-twin simulator.
 
 ---
 
 ### [PROJECTRA](https://github.com/Vaidik04/Projectra) &nbsp;·&nbsp; `TypeScript` `Next.js` `FastAPI` `PostgreSQL / pgvector`
-**Personal developer operating system & source-backed continuity layer**
+A personal developer OS built because stepping away from a side project for a month shouldn't cost two hours of digging through old branches just to remember where you left off.
 
-> If you pause a multi-repo project for a month, you shouldn't lose two hours piecing together where you left off.
+Routine commits and webhooks never burn LLM tokens. `apps/web` (Next.js + React Flow), `services/api` (FastAPI + Pydantic v2 + OpenAPI codegen), and Celery/Redis workers build continuity snapshots deterministically. AI only runs when you ask, tags guesses as `inferred`, and checks citations.
 
-- **Deterministic-first work graph:** Routine commits and webhooks never burn LLM tokens. `apps/web` (Next.js + React Flow), `services/api` (FastAPI + Pydantic v2 + OpenAPI codegen), and Celery/Redis workers build continuity snapshots deterministically; AI runs only when asked, with explicit `inferred` tagging and citation checks.
-- **Strict source boundaries & privacy:** Read-only GitHub App owns issues/PR state (no vanity commit-count scores). The VS Code companion uses `SecretStorage`, Workspace Trust, and an offline outbox—never collecting file contents, terminal output, or keystrokes.
-- **Hybrid memory stack:** PostgreSQL 16 + `pgvector` + Row-Level Security (RLS) policies paired with BM25 + semantic retrieval and a `PROJECTRA-MEMORY` evaluation harness.
+GitHub stays the source of truth for issues and PRs through a read-only GitHub App (no vanity commit-count scores). The VS Code companion uses `SecretStorage`, Workspace Trust, and an offline outbox without reading file contents, terminal output, or keystrokes. Memory sits on PostgreSQL 16 + `pgvector` + RLS policies with BM25 and semantic retrieval, backed by a `PROJECTRA-MEMORY` eval harness.
 
 <br/>
 
@@ -156,18 +150,16 @@ Three engineering systems focused on **verifiable recovery**, **cloud-free peer 
 ## 03 — Applied AI, Diagnostics & Quantitative Systems
 
 ### [AXIOMFORGE](https://github.com/Vaidik04/AxiomForge) &nbsp;·&nbsp; `Python` `FastAPI` `Celery` `React` `TypeScript`
-**Physical model intelligence · Confounding-Aware Diagnostic Investigation (CADI)**
-
-A diagnostic platform—not a general physics simulator—for investigating *why* a physical simulation disagrees with reference observations. Combines structural, parametric, and observational hypotheses with expected-risk experiment selection, explicit **non-identifiability reporting**, open-set rejection of inadequate models, and reproducible regression tests. Every report separates an **experimentally verified cause** from a **plausible explanation**. *(Not certified for safety-critical control; never auto-replaces a production model.)*
+A diagnostic platform for figuring out why a physical simulation disagrees with real observations. Rather than acting as a general simulator, it uses Confounding-Aware Diagnostic Investigation (**CADI**) to weigh structural, parametric, and observational explanations, pick the next informative experiment, report non-identifiability, and reject bad candidate models. Reports always keep an experimentally verified cause separate from a plausible explanation. *(Not certified for safety-critical control, and it never swaps a production model automatically.)*
 
 ---
 
 ### [QROUTE](https://github.com/Vaidik04/QRoute) &nbsp;·&nbsp; `Python` `FastAPI` `PostGIS` `SUMO / TraCI` `WebSockets`
-**Traffic digital twin & real-time dynamic rerouting orchestrator** *(SIH ecosystem with [`q-transit-nexus`](https://github.com/Vaidik04/q-transit-nexus))*
+The backend orchestrator and control dashboard for a traffic digital twin built in the SIH ecosystem alongside [`q-transit-nexus`](https://github.com/Vaidik04/q-transit-nexus).
 
-Central orchestration backend (`QRoute`) built with modular **FastAPI** services, dual **PostgreSQL / PostGIS + SQLite** SQLAlchemy ORM, **SUMO / TraCI** simulation adapters, and a real-time **WebSockets** engine (`traffic_update`, `optimization_progress`, `route_changed`, `simulation_update`). Ingests road incidents, executes pluggable **Adaptive D-QPSO** (plus QPSO, PSO, GA, ACO) VRP re-optimisation, and streams GeoJSON route updates to a **Leaflet + Chart.js** dashboard.
+Built with modular FastAPI services, a dual PostgreSQL/PostGIS + SQLite SQLAlchemy ORM, SUMO/TraCI simulation adapters, and live WebSockets (`traffic_update`, `optimization_progress`, `route_changed`, `simulation_update`). When a road incident hits, it runs Adaptive D-QPSO (plus QPSO, PSO, GA, and ACO) to re-optimise routes and streams GeoJSON updates to a Leaflet + Chart.js dashboard.
 
-**Verified prediction baseline** from [`q-transit-nexus/137ML/prediction/artifacts/eval_results.json`](https://github.com/Vaidik04/q-transit-nexus/blob/main/137ML/prediction/artifacts/eval_results.json) (LightGBM, synthetic traffic simulation, chronological 70/15/15 split, `59,980` train / `12,860` held-out test rows, `19.72s` train / `2.23s` inference):
+Here is the baseline from [`q-transit-nexus/137ML/prediction/artifacts/eval_results.json`](https://github.com/Vaidik04/q-transit-nexus/blob/main/137ML/prediction/artifacts/eval_results.json) (LightGBM on synthetic traffic data, chronological 70/15/15 split, `59,980` train / `12,860` test rows, `19.72s` train / `2.23s` inference):
 
 | Horizon | MAE | RMSE | MAPE | R² |
 | :---: | :---: | :---: | :---: | :---: |
@@ -179,34 +171,33 @@ Central orchestration backend (`QRoute`) built with modular **FastAPI** services
   <img src="./assets/diagrams/q-transit-baseline.svg" width="100%" alt="QRoute LightGBM baseline MAPE and R squared across three forecast horizons" />
 </div>
 
-<sub><em>Synthetic-data model evaluation only—not live-city telemetry or evidence of a deployed public routing service.</em></sub>
+<sub><em>Synthetic simulation numbers only, not live-city telemetry or a deployed routing service.</em></sub>
 
 ---
 
 ### [STOCKTRACKER PRO](https://github.com/Vaidik04/StockTracker-Portfolio-Prediction) &nbsp;·&nbsp; `Python` `FastAPI` `SQLite WAL` `scikit-learn`
-**Indian NSE/BSE portfolio accounting, risk engine & ML forecasting**
+An Indian NSE/BSE equity tracker, portfolio ledger, and forecasting tool. It tracks `BUY`, `SELL`, `DIVIDEND`, `SPLIT`, and `BONUS` events with FIFO cost basis, XIRR, STCG/LTCG estimates, and CSV imports from Zerodha, Groww, or Upstox.
 
-- **FIFO Ledger & Indian Tax:** `BUY` / `SELL` / `DIVIDEND` / `SPLIT` / `BONUS` ledger with FIFO cost basis, XIRR, realized/unrealized P&L, STCG/LTCG estimation, and Zerodha/Groww/Upstox CSV import.
-- **Risk & Backtesting:** Aligned-date Beta, Alpha, Sharpe, Sortino, Calmar, 95% Historical VaR/CVaR, correlation matrix, and a 5-strategy backtester (`MA Crossover`, `RSI Reversal`, `MACD`, `Bollinger Breakout`, `Supertrend`) with slippage & brokerage.
-- **Forecasting:** `TimeSeriesSplit` walk-forward CV using quantile `GradientBoostingRegressor` (`q10` / `q50` / `q90`) prediction cones, TradingView Lightweight Charts, and deterministic offline demo fallback.
+On the analytics side, it computes Beta, Alpha, Sharpe, Sortino, Calmar, 95% Historical VaR/CVaR, and runs a 5-strategy backtester (`MA Crossover`, `RSI Reversal`, `MACD`, `Bollinger Breakout`, `Supertrend`) with slippage and brokerage. Forecasting uses `TimeSeriesSplit` walk-forward CV with quantile `GradientBoostingRegressor` cones (`q10` / `q50` / `q90`), TradingView Lightweight Charts, and an offline demo mode.
 
 ---
 
 ### HARP-GPU &nbsp;·&nbsp; `Ongoing Research`
-**History-Aware Runtime Prediction for GPU Workloads** — investigating whether recent workload history improves runtime prediction under dynamic frequency scaling and changing operating conditions, connecting workload features with energy-aware scheduling. *(Ongoing investigation, not a published result.)*
+An ongoing study on **History-Aware Runtime Prediction for GPU Workloads**: testing whether recent workload history helps predict GPU runtimes when frequencies and operating conditions shift. Still under investigation, not a published result.
 
 ---
 
-## 04 — Engineering Principles & Stack
+## 04 — How I Build & Stack
 
-- **Domain rules before pixels:** Ledger math, GST splits, and court procedures drive the schema—never generic CRUD templates.
-- **Offline & privacy as hard constraints:** Default to local-first storage, encrypted vaults, zero unnecessary permissions, and minimal telemetry.
-- **Design for failure:** Process death, interrupted writes, retries, and duplicate deliveries are normal operating conditions.
-- **Separate observation from proof:** A UI message is not persistence; a plausible hypothesis is not an experimentally verified cause.
-- **Keep metrics honest:** Label synthetic benchmarks, report uncertainty explicitly, and never ship vanity health scores.
+A few habits that show up across most of my repos:
+
+- Learn the trade rules first. Ledger math, GST splits, and court procedures should shape the schema from day one.
+- Treat offline use and privacy as defaults. Store data locally, encrypt sensitive vaults, and skip permissions and telemetry you don't actually need.
+- Assume things fail mid-flight. Process death, retries, interrupted writes, and duplicate deliveries are everyday cases.
+- Don't confuse a green toast with proof. Check the database, keep uncertainty visible, and label synthetic benchmarks clearly.
 
 <details>
-  <summary><strong>Full technical toolkit — languages, frameworks, data &amp; tooling</strong></summary>
+  <summary><strong>Full toolkit (languages, frameworks, data &amp; tooling)</strong></summary>
   <br/>
 
   | Layer | Technologies |
@@ -219,27 +210,27 @@ Central orchestration backend (`QRoute`) built with modular **FastAPI** services
   | **Distributed & Ops** | Nearby Connections (`P2P_CLUSTER`), Android NSD, Celery, Redis, WebSockets, Docker, Alembic, Pytest, Ruff |
   | **Simulation** | SUMO, TraCI, OpenStreetMap / OSMnx, Adaptive D-QPSO / PSO / GA / ACO |
 
-  <sub>Depth varies by tool; the repositories linked above demonstrate how each is used in practice.</sub>
+  <sub>Depth varies by tool; the linked repositories show how each one is actually used.</sub>
 </details>
 
 ---
 
 ## 05 — Beyond Software
 
-- **[VaidikTech](https://www.vaidiktech.app)** — product hub, comparison matrix, and help centre for Girvi, JewelBill, and AdvoKosh (`Next.js 16 · React 19 · Tailwind v4 · Cloudflare Pages`).
-- **[VaidikRatnam](https://www.vaidikratnam.com)** — digital showroom for my family's jewellery and gemstone business combining astronomical Kundali guidance (`astronomy-engine`), BIS gold & natural Ratna verification, structured appointment tokens, and a 5-role PBKDF2/HMAC admin studio (`Next.js 16 · LibSQL · Supabase RLS`).
-- **[Personal Portfolio](https://vaidikgandhi.vercel.app)** — 51 generated pages documenting 38 software builds, architecture deep-dives, interactive math/systems labs, and automated verification checks (`Next.js 14 · Three.js / R3F · Framer Motion`).
+- **[VaidikTech](https://www.vaidiktech.app)** is the home for Girvi, JewelBill, and AdvoKosh, with comparison tables and searchable help docs (`Next.js 16 · React 19 · Tailwind v4 · Cloudflare Pages`).
+- **[VaidikRatnam](https://www.vaidikratnam.com)** is a website I built for my father's jewellery and gemstone shop. It pairs `astronomy-engine` Kundali guidance with BIS gold and natural gemstone verification, structured appointment tokens, and a 5-role PBKDF2/HMAC admin studio (`Next.js 16 · LibSQL · Supabase RLS`).
+- **[Personal Portfolio](https://vaidikgandhi.vercel.app)** holds 51 generated pages covering 38 documented builds, architecture notes, interactive labs, and verification checks (`Next.js 14 · Three.js / R3F · Framer Motion`).
 
 ---
 
 <div align="center">
-  <strong>Build for reality. Understand the whole system. Prove that it holds up.</strong><br/>
+  <strong>Build something useful. Understand how it actually works. Prove it holds up.</strong><br/>
   <sub>
-    <a href="https://vaidikgandhi.vercel.app">PORTFOLIO</a> ·
-    <a href="https://www.vaidiktech.app">VAIDIKTECH</a> ·
-    <a href="https://www.vaidikratnam.com">VAIDIKRATNAM</a> ·
-    <a href="https://github.com/Vaidik04">GITHUB</a> ·
-    <a href="https://www.linkedin.com/in/vaidik-gandhi-395b11378">LINKEDIN</a> ·
-    <a href="mailto:vaidik.gandhi1@gmail.com">EMAIL</a>
+    <a href="https://vaidikgandhi.vercel.app">Portfolio</a> ·
+    <a href="https://www.vaidiktech.app">VaidikTech</a> ·
+    <a href="https://www.vaidikratnam.com">VaidikRatnam</a> ·
+    <a href="https://github.com/Vaidik04">GitHub</a> ·
+    <a href="https://www.linkedin.com/in/vaidik-gandhi-395b11378">LinkedIn</a> ·
+    <a href="mailto:vaidik.gandhi1@gmail.com">Email</a>
   </sub>
 </div>
