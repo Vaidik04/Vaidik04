@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/brand/hero-banner.png" width="100%" alt="Vaidik Gandhi — Build for reality. Shipped Android Products, Reliability Systems, Applied AI." />
+  <img src="./assets/brand/hero-banner.png" width="100%" alt="Vaidik Gandhi — Software built for reality. Offline-first Android, Reliability Engineering, Applied AI." />
 </div>
 
 <div align="center">
